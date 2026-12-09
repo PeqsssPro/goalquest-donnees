@@ -10,8 +10,9 @@ Les matchs joués et à venir dans les stades de l'appli GoalQuest, depuis la sa
 
 ## Sources
 
-- Résultats et calendriers : [openfootball/football.json](https://github.com/openfootball/football.json),
-  dans le domaine public (CC0).
+- Résultats et calendriers : [openfootball](https://github.com/openfootball) (football.json, champions-league,
+  england, deutschland, espana, italy, europe), dans le domaine public (CC0).
+- Finales sur terrain neutre : table de scripts/matchs-txt.mjs.
 - Stade de chaque club à la date du match : [Wikidata](https://www.wikidata.org) (CC0).
 
 Fichiers générés par `scripts/generer-matchs.mjs` du dépôt de l'appli.
