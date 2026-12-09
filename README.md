@@ -12,6 +12,8 @@ Les matchs joués et à venir dans les stades de l'appli GoalQuest, depuis la sa
 
 - Résultats et calendriers : [openfootball](https://github.com/openfootball) (football.json, champions-league,
   england, deutschland, espana, italy, europe), dans le domaine public (CC0).
+- Coupes avant les saisons couvertes par openfootball : [Wikipédia en anglais](https://en.wikipedia.org)
+  (modèles Football box, texte sous licence CC BY-SA ; seuls des faits — dates, équipes, scores, stades — sont repris).
 - Finales sur terrain neutre : table de scripts/matchs-txt.mjs.
 - Stade de chaque club à la date du match : [Wikidata](https://www.wikidata.org) (CC0).
 

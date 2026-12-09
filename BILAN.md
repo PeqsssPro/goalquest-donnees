@@ -1,7 +1,7 @@
 # Matchs des stades : bilan
 
-- 90199 matchs rangés dans 983 stades (12682 matchs sans stade sur la carte).
-- 3170 équipes, 1748 non reconnues sur Wikidata.
+- 98643 matchs rangés dans 1079 stades (20904 matchs sans stade sur la carte).
+- 6175 équipes, 2212 non reconnues sur Wikidata.
 
 ## Saisons disponibles par compétition
 
@@ -27,7 +27,7 @@
 - de.1 (Bundesliga) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - de.2 (2. Bundesliga) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26
 - de.3 (3. Liga) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21
-- de.cup (Coupe d’Allemagne) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- de.cup (Coupe d’Allemagne) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2018-19, 2019-20, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2025-26, 2026-27, 2026-27
 - dk.cup (Coupe du Danemark) : 2024-25
 - dz.1 (Ligue 1 algérienne) : 2024-25
 - eg.1 (Premier League égyptienne) : 2024-25
@@ -35,31 +35,31 @@
 - en.2 (Championship) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - en.3 (League One) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
 - en.4 (League Two) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
-- en.eflcup (Coupe de la Ligue anglaise) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25
-- en.facup (FA Cup) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25
+- en.eflcup (Coupe de la Ligue anglaise) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2018-19, 2019-20, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26
+- en.facup (FA Cup) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2018-19, 2019-20, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - es.1 (LaLiga) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - es.2 (LaLiga 2) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
-- es.cup (Coupe du Roi) : 2020-21, 2021-22, 2022-23, 2023-24, 2024-25
+- es.cup (Coupe du Roi) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - fr.1 (Ligue 1) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - fr.2 (Ligue 2) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
-- fr.cup (Coupe de France) : 2024-25
+- fr.cup (Coupe de France) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - gr.1 (Super League grecque) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
 - hu.1 (NB I) : 2018-19, 2020-21
 - hu.cup (Coupe de Hongrie) : 2024-25
 - is.cup (Coupe d’Islande) : 2025
 - it.1 (Serie A) : 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
 - it.2 (Serie B) : 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
-- it.cup (Coupe d’Italie) : 2020-21, 2021-22, 2022-23, 2023-24, 2024-25
+- it.cup (Coupe d’Italie) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - jp.1 (J1 League) : 2019, 2020, 2025
 - li.cup (Coupe du Liechtenstein) : 2023-24, 2024-25
 - ma.1 (Botola Pro) : 2024-25
 - mls (MLS) : 2025
 - mx.1 (Liga MX) : 2018-19, 2019-20, 2020-21, 2024-25
 - nl.1 (Eredivisie) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
-- nl.cup (Coupe des Pays-Bas) : 2024-25
+- nl.cup (Coupe des Pays-Bas) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - no.cup (Coupe de Norvège) : 2025
 - pt.1 (Liga Portugal) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
-- pt.cup (Coupe du Portugal) : 2024-25
+- pt.cup (Coupe du Portugal) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26
 - ro.cup (Coupe de Roumanie) : 2024-25
 - ru.1 (Premier-Liga russe) : 2018-19, 2019-20, 2020-21
 - ru.2 (FNL) : 2019-20
@@ -67,44 +67,55 @@
 - si.cup (Coupe de Slovénie) : 2024-25
 - tr.1 (Süper Lig) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
 - tr.2 (1. Lig) : 2019-20
-- tr.cup (Coupe de Turquie) : 2024-25
-- uefa.cl (Ligue des champions) : 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26
-- uefa.clq (Ligue des champions (qualifications)) : 2024-25, 2025-26
-- uefa.conf (Ligue Europa Conférence) : 2021-22, 2022-23, 2023-24, 2024-25
+- tr.cup (Coupe de Turquie) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
+- uefa.cl (Ligue des champions) : 2010-11, 2011-12, 2011-12, 2012-13, 2012-13, 2013-14, 2013-14, 2014-15, 2014-15, 2015-16, 2015-16, 2016-17, 2016-17, 2017-18, 2017-18, 2018-19, 2018-19, 2019-20, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2025-26, 2026-27
+- uefa.clq (Ligue des champions (qualifications)) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26, 2025-26, 2026-27
+- uefa.conf (Ligue Europa Conférence) : 2021-22, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
 - uefa.confq (Ligue Europa Conférence (qualifications)) : 2024-25, 2025-26
-- uefa.el (Ligue Europa) : 2020-21, 2021-22, 2022-23, 2023-24, 2024-25
-- uefa.elq (Ligue Europa (qualifications)) : 2024-25, 2025-26
+- uefa.el (Ligue Europa) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2020-21, 2021-22, 2021-22, 2022-23, 2022-23, 2023-24, 2023-24, 2024-25, 2024-25, 2025-26, 2026-27
+- uefa.elq (Ligue Europa (qualifications)) : 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2024-25, 2025-26, 2025-26, 2026-27
 
 ## Équipes non reconnues
 
-- 1. CfR Pforzheim
-- 1. FC Düren
-- 1. FC Kaan-Marienborn
+- 
 - 1. FC Lok Leipzig
 - 1. FC Lok Stendal
 - 1. FC Phönix Lübeck
-- 1. FC Rielasingen-Arlen
 - 1. FK Příbram
 - 1. HFK Olomouc
 - 1. SK Prostějov
 - 1. Wiener Neustädter SC
-- 1461 Trabzon FK
+- 1074 Çankırıspor
+- 12 Bingölspor
+- 1877 Alemdağspor
 - 1908 SZAC
+- 1922 Akşehirspor
+- 1923 Afyonkarahisar
+- 1923 Mustafakemalpaşa
+- 1926 Bulancakspor
+- 1954 Kelkit Belediyespor
+- 1954 Kelkit Bld.Spor
+- 1964 Silifkespor
 - 1° de Dezembro
+- 1º de Maio
+- 23 Elazığ
 - 23 Elazığ FK
-- 24 Erzincanspor
-- 52 Orduspor
+- 23 Elazığ Futbol Kulübü
+- 68 Aksarayspor
+- A.D. Porto da Cruz
 - AB Gladsaxe
 - AB Tårnby
-- AC Ajaccio
-- AC Arles-Avignon
+- AC Basse-Goulaine
 - AC Bellinzona
+- AC Chapelain Foot
+- AC Houilles
 - AC Malcantone
 - AC Paris 15
+- AC Pouzauges-Réaumur
 - AC Renate
+- AC Seyssinet
 - AC Taverne
 - ACFC Brabrand
-- ACV Assen
 - AD Camacha
 - AD Llerenense
 - AD Machico
@@ -112,26 +123,87 @@
 - AD San Juan
 - AD Sanjoanense
 - AD Tardienta
-- ADO '20
 - AE Kifisias
 - AE Lárissa
 - AE Zakakiou
+- AF Biars Bretenoux
 - AFC Ajax Zaterdag
+- AFC Creil
 - AFC Câmpulung Muscel
-- AFC Fylde
 - AFC Metalul Buzău
-- AFC Sudbury
+- AG Caennaise
+- AG Plouvorn
 - AO Agia Napa
+- APM Metz
+- APM Metz FC
+- AS Aixoise
+- AS Atlas Paillade
+- AS Baume-les-Dames
 - AS Beauvais
-- AS Béziers
+- AS Belfort Sud
+- AS Bourny Laval
+- AS Bron Grand Lyon
+- AS Cagnes-Le Cros
+- AS Carrières Grésillons
+- AS Chatou
+- AS Contres
+- AS Domérat
+- AS Erstein
+- AS Frontignan AC
+- AS Gamaches
+- AS Genouilleux Guéreins Montceaux
 - AS Ginglin Cesson
+- AS Ginglin-Cesson
 - AS Guereins
+- AS Gémenos
 - AS Koma Elektra
+- AS Lattoise
+- AS Lavernose-Lherm-Mauzac
+- AS Maximoise
+- AS Mazères Uzos Rontignon
+- AS Merpins
+- AS Misérieux-Trévoux
+- AS Montchat Lyon
 - AS Montferrand
-- AS Samaritaine
-- AS Vitré
+- AS Montigny-lès-Metz
+- AS Montlouis-sur-Loire
+- AS Morhange
+- AS Muret
+- AS Nord Vignoble
+- AS Pagny-sur-Moselle
+- AS Plomelin
+- AS Portugais Saint-Francois Thionville
+- AS Puissalicon-Magalas
+- AS Ribeauvillé
+- AS Rosador
+- AS Saint-Ouen-l'Aumône
+- AS Sainte-Suzanne
+- AS Savigneux-Montbrison
+- AS St Pantaleon
+- AS St-Just St-Rambert
+- AS Steenvoorde
+- AS Steenvorde
+- AS Sud Ardèche
+- AS Sundhoffen
+- AS Talange
+- AS Trouville-Deauville
+- AS Val de Reuil-Vaudreuil-Poses
+- AS Verson
+- AS Vignoc-Hédé-Guipel
+- AS Villers Houlgate Côte Fleurie
+- AS Violaines
+- AS de la Cayolle
+- AS du Pays Neslois
+- AS Étoile de Matoury
 - ASA Aarhus
-- ASC Biesheim
+- ASC Hazebrouck
+- ASC La Courneuve
+- ASC Makes
+- ASC Ouest
+- ASC Saint-Apollinaire
+- ASC Siroco Les Abymes
+- ASE Matoury
+- ASI Mûrs-Erigné
 - ASJR Football
 - ASK Ebreichsdorf
 - ASK Voitsberg
@@ -139,6 +211,12 @@
 - ASKÖ Gmünd
 - ASKÖ Köttmannsdorf
 - ASKÖ Oedt
+- ASL Koetzingue
+- ASL Kœtzingue
+- ASPTT Brest
+- ASPTT Cholet
+- ASPTT Dijon
+- ASU Grand Santi
 - ASV Draßburg
 - ASV Schrems
 - ASV Siegendorf
@@ -146,85 +224,97 @@
 - ATSV Stadl-Paura
 - ATSV Wolfsberg
 - AUGC Deportiva Ceuta
-- AVS
+- AWC
 - Aalborg BK
 - Aalborg Chang
 - Aalborg Freja
 - Aarhus Fremad
 - Aarhus GF
-- Académica de Coimbra
-- Achilles Veen
+- Abrantes e Benfica
+- Adana 01
+- Adana 01 Futbol Kulübü
+- Adana 1954
 - Adana 1954 FK
-- Adana Demirspor
-- Adanaspor
-- Adıyaman FK
-- Afjet Afyonspor
+- Adana 1954 Futbol Kulübü
+- Adana Adaletgücü
+- Adıyaman 1954 SK
 - Afríka
+- Afyonspor Kulübü
 - Agricola Borcea
+- Aguiar da Beira
 - Aigles d'Or de Mana
-- Akhisar Belediyespor
+- Ailly sur Somme FC
+- Ailly-sur-Somme
 - Akritas Chlorakas
 - Al Masry Club
+- Alanya 1221
 - Alanya 1221 FSK
+- Alanya Kestelspor
 - Albirex Niigata
-- Aldershot Town
-- Alfreton Town
 - Aliança de Gandra
 - Aliağa FK
+- Aliağa Futbol A.Ş.
 - Allerød FK
-- Almere City FC
+- Almodôvar
+- Alqueidão da Serra
 - Alta IF
+- Alta Lisboa
 - Altay Izmir
 - Altrincham FC
+- Altındağspor
+- Altınova Belediyespor
 - Alvechurch FC
 - Amarante FC
 - Amasyaspor
+- Amasyaspor 1968 Futbol Kulübü
+- Amasyaspor Futbol Kulübü
 - Amazonas FC AM
-- Amed SK
+- Amber Çay Eynesil Bld.
+- Amiense
+- Amigos da Paz
 - Amora FC
 - América MG
 - Anadia FC
-- Anadolu Üniversitesi
 - Anagennisi Derynias
 - Anaitasuna FT
-- Ankara Demirspor
-- Ankaraspor
-- Antalyaspor
+- Ancienne Château-Gontier
 - Antequera CF
+- Ançã
 - Apollon Smyrnis
 - Arandina CF
 - Argeș Pitești
 - Arnavutköy Belediye
+- Arnavutköy Belediyespor
 - Arosa SC
 - Arras Football
-- Arronches e Benfica
 - Arsenal Tula
 - Arsenal de Sarandí
 - Arsenal Česká Lípa
-- Artvin Hopaspor
+- Arıt Kayadibispor
 - Asker SK
 - Askøy FK
+- Association Saint-Laurent Billère
 - Association Still-Mutzig
 - Associação Académica de Coimbra
 - Astur CF
 - Atarfe Industrial CF
 - Athletic MG
-- Atlas Delmenhorst
 - Atlétic Escaldes (AND)
-- Atlético Astorga
-- Atlético Espeleño
 - Atlético Goianiense
-- Atlético Mancha Real
 - Atlético Marinhense
-- Atlético Saguntino
+- Atlético Riachense
 - Atlético Sanluqueño CF
 - Atlético de Lugones
-- Atlético dos Arcos
 - Atzeneta UE
+- Auby
+- Auch Football
 - Augnablik
+- Aunis AFC
+- Auray FC
+- Avanti '31
 - Avaí SC
 - Avenir Mourenxois
-- Ayvalıkgücü Belediyespor
+- Avenir Theix
 - Ağrı 1970 SK
 - B 1908 Amager
 - B 1909 Odense
@@ -234,81 +324,88 @@
 - BFC Daugavpils (LVA)
 - BK Avarta
 - BKV Elöre SC
-- BSC Hastedt
-- BVV Barendrecht
 - Bagsværd BK
 - Bahia BA
-- Bahlinger SC
 - Bala Town (WAL)
+- Balaruc-les-Bains
 - Balatonalmádi SE
-- Balıkesirspor
 - Banbury United FC
-- Bandırmaspor
-- Baník Ostrava
+- Bandrélé FC
 - Baník Ostrava (CZE)
+- Barreiro
+- Barrosas
 - Barrow AFC
-- Batman Petrolspor
+- Bartınspor
+- Bassin Arcachon
 - Bayburt İl Özel İdare
+- Bayburtspor
+- Başkent Gözgözler Akademi FK
 - Beijing Guoan
 - Beijing Renhe FC
 - Belasitsa Petrich
 - Belediye Derincespor
-- Belediye Kütahyaspor
-- Belenenses SAD
+- Belleville St Jean-d'Ardières
 - Benátky nad Jizerou
 - Bergantiños FC
-- Beykoz Anadoluspor
+- Berre
+- Beykoz İshaklı
 - Beykoz İshaklı SF
+- Beykoz İshaklıspor
 - Beyoğlu Yeni Çarşı FK
 - BiH Odense
 - Biars-Bretenoux
-- Billericay Town
-- Bishop's Stortford
+- Bigaspor
+- Bilecik 1969
+- Bitlis 1916
+- Bitlis Özgüzeldere
 - Bitlis Özgüzelderespor
 - Bjørkelangen
 - Bjørnevatn IL
-- Blau-Weiß Lohne
-- Blauw Geel '38
-- Blauw Wit '34
-- Boavista
+- Blanc Mesnil SF
 - Boavista FC
-- Bodrum FK
-- Boluspor
-- Boreham Wood
+- Bondues FC
+- Bornova 1877
 - Bornova FK
-- Boston United
+- Borçkaspor
 - Botafogo RJ
 - Botafogo SP
 - Bowers & Pitsea FC
+- Boyabat 1868 Spor
+- Bozüyük Vitraspor
 - Brabrand IF
-- Brackley Town
-- Bracknell Town
-- Braintree Town
 - Brattvåg IL
-- Bremer SV
+- Breno
+- Bresse Jura Foot
 - Brito SC
 - Brumunddal
 - Bryne FK
+- Brétigny
 - Brønshøj BK
-- Bucaspor 1928
+- Bucak Belediye Oğuzhanspor
+- Bucak Bld. Oğuzhanspor
 - Budafoki MTE
 - Budapesti VSC
 - Budaörs SC
 - Bulvarspor
+- Burdur MAKÜ Spor
+- Burhaniye Bld.
+- Bursa Nilüfer
 - Bursa Nilüfer FK
-- Bursaspor
+- Bursa Yıldırımspor
 - Bury FC
 - Buxton FC
 - Byåsen Toppfotball
 - Bærum SK
 - Békéscsaba 1912 Előre SE
-- Büyükçekmece Tepecikspor
-- C'Chartres Football
+- Béthune
 - CA Antoniano
 - CA Boulay
 - CA Cirbonero
 - CA Pulpileño
 - CA Pêro Pinheiro
+- CA Vitry
+- CA Éperlecques
+- CAS Escaudœuvres
 - CD Alcains
 - CD Aldeano
 - CD Alfaro
@@ -388,6 +485,8 @@
 - CE Andratx
 - CE L'Hospitalet
 - CE Manresa
+- CE Palavas
+- CEP Lorient
 - CF Badalona Futur
 - CF Fuenlabrada
 - CF Jaraíz
@@ -401,118 +500,171 @@
 - CFI Alicante
 - CFJ Mollerussa
 - CG Haubourdin
-- CO Les Ulis
+- CO Avallon
 - COBSP Football
+- COBSP Saint-Brieuc
+- COS Villers
 - CP Chinato
 - CP Mijas Las Lagunas
+- CPB Bréquigny Football
+- CPBB Rennes
 - CR Brasil AL
 - CR Khemis Zemamra
 - CS Afumaţi
+- CS Betton
+- CS Blénod
 - CS Blénod et Pont-á-Mousson
 - CS Brétigny
+- CS Chaumont-en-Vexin
 - CS Cristal (PER)
 - CS Feytiat
-- CS Moulien
+- CS Homécourt
+- CS Mainvilliers
+- CS Neuville
+- CS Plédran
 - CS Sanatatea Cluj
+- CS Volvic
 - CSA AL
 - CSC Dumbrăvița
 - CSM Alexandria
 - CSM Focșani
+- CSM Gennevilliers
 - CSM Pașcani
 - CSM Reşiţa
 - CSM Râmnicu-Vâlcea
 - CSM Slatina
 - Calais Beau Marais
 - Caldas SC
+- Calonne-Ricouart FC Cite 6
+- Calvão
+- Canaviais
 - Cannet Rocheville
-- Canvey Island
-- Carlisle United
 - Carnoux FC
-- Carshalton Athletic
+- Cartaxo
+- Carção
 - Casa Pia AC
 - Cazaux Olympique
 - Ceahlăul Piatra Neamt
 - Ceará CE
 - Ceará SC
 - Ceramica Cleopatra
-- Ceuta 6 de Junio
+- Cerva
 - Chalkanoras Idaliou
-- Chambéry SF
-- Chamois Niortais
+- Chamois Niortais Saint-Florent
+- Champigny FC 94
 - Changchun Yatai
-- Chelmsford City
+- Chassieu Décines
+- Chassieu Décines FC
+- Chatou AS
 - Chernolomets Popovo
-- Chesham United
 - Chester FC
 - Chichester City FC
 - Chiclana CF
-- Chippenham Town
 - Chlumec nad Cidlinou
 - Chongqing Lifan
 - Christiansbjerg IF
 - Chur 97
-- Ciudad de Lucena
+- Cizre Belediyespor
+- Cizre Serhatspor
+- Claye-Souilly SF
+- Clouange
 - Club Alianza Lima (PER)
 - Club Bolívar (BOL)
+- Club Olympique Briochin
 - Club The Strongest (BOL)
 - Club Universitario de Deportes (PER)
+- Cluses Scionzier FC
 - Cluses-Scionzier FC
-- Coalville Town
+- Cluzona
 - Colón de Santa Fe
-- Concord Rangers
 - Concordia Chiajna
 - Connah's Quay Nomads (WAL)
 - Corinthians SP
 - Coritiba FBC
 - Coritiba PR
+- Coruchense
+- Cosne UCS
+- Courense
+- Coutada
+- Crato
 - Cray Valley PM
 - Criciúma SC
 - Csornai SE
 - Csákvári TK
 - Cuiabá MT
-- Curzon Ashton
+- Culatrense
+- Côte Chaude Sportif
 - DAW Schaijk
 - DEAC
+- DFS
+- DOS'37
+- DTS '35 Ede
+- DTS Ede
+- DUNO D
 - DVS'33
-- Dagenham & Redbridge
+- DWOW
+- DZOH
 - Dalian Pro
 - Dalian Yifang FC
 - Dalum IF
 - Dalvík/Reynir
+- Damaiense
 - Darlington FC
-- De Graafschap
-- De Treffers
-- Denizlispor
-- Deportivo Murcia
+- Deltasport
+- Denizli İY Güreller
+- Denizli İdman Yurdu 1959
+- Dersimspor
+- Desportivo de Monção
+- Desportivo de Ronfe
 - Deutschlandsberger SC
 - Diables Noirs
-- Dinamo San Juan
+- Diables Noirs de Combani
 - Dinan Léhon
-- Diyarbekirspor
+- Dinsheim
 - Diósgyöri VTK
-- Don Benito
 - Dornbirner SV
 - Dorogi FC
-- Dover Athletic
-- Dulwich Hamlet
+- Doğubayazıt
+- Dumiense
 - Dunaújváros PASE
 - Dynamo České Budějovice
-- Düzcespor
+- EA Saint Renan
+- EA Saint-Renan
 - EC Juventude
 - EF Dolorense
+- ES Anzin-Saint-Aubin
+- ES Aubance
 - ES Beaumont Saint-Cyr
-- ES Grau-du-Roi
+- ES Boulazac
+- ES Bully-les-Mines
+- ES Buxerolles
+- ES Chilly
+- ES Dominicaine
+- ES Fosséenne
+- ES Gandrange
+- ES Guérétoise
+- ES Heillecourt
+- ES Lambresienne
+- ES Molsheim-Ernolsheim
 - ES Mostaganem
-- ES Thaon
-- ESA Linas-Montlhéry
+- ES Nanterre
+- ES Parisienne
+- ES Saint-Zacharie
+- ES Tarentaise
+- ES Villerupt-Thil
+- ES de Veauche
+- ESAP Metz Borny
 - ESB Marboz
+- ESC Longueau
+- ESFC Falaise
+- ESM Hamel
 - ESMTK Budapesti
 - ESOF La Roche
-- EVV
-- Eastbourne Borough
+- ESOFV La Roche-sur-Yon
+- EUGA Ardziv
 - Eastleigh FC
-- Ebbsfleet United
-- Edirnespor
+- Ebersheim
+- Efeler 09
 - Efeler 09 Spor
 - Egersunds IK
 - Egri FC
@@ -520,35 +672,51 @@
 - Eiger FK
 - Eik Tønsberg
 - Einheit Wernigerode
-- Elazığspor
+- Eintracht Celle
+- Eirense
+- Elazığ Karakoçan FK
 - Elliði
 - Elnesvågen
 - Elverum Fotball
 - Eléctrico FC
 - Enisey Krasnoyarsk
 - Enosis Neon Paralimni
-- Entente Feignies Aulnoye
+- Entente Boé Bon-Encontre
+- Entente Centre Ornain
+- Entente Crest-Aouste
+- Entente Feignies-Aulnoye
+- Entente Itancourt-Neuville
+- Entente Saint-Clément-Montferrier
 - Envigado FC
 - Erbaaspor
+- Erciyes 38
 - Erciyes 38 FSK
-- Ergene Velimeşe
+- Ernéenne Foot
 - Erokspor
+- Erzincanspor
 - Esbjerg fB
-- Eskişehirspor
+- Eskişehir Anadolu
+- Eskişehir Anadolu SF
+- Espoir de Sainte-Luce
+- Espérance Aulnay
+- Espérance Chartres-de-Bretagne
 - Estrela FC V. Novas
+- Estudantes Africanos
 - Ethnikos Achna
-- Etimesgut Belediyespor
 - Etoile Carouge FC
 - Etoile Club Anstaing Chéreng
-- Excelsior '31
-- Excelsior Maassluis
-- Eyüpspor
+- Etoile Maritime FC
+- Eveil des Trois-Ilets
+- Eynesil Bld.
+- Ezinespor
 - FA 2000
 - FA Illkirch Graffenstaden
+- FA Le Cendre
+- FA Morlaàs Est Béarn
 - FA Šiauliai (LTU)
 - FBC Melgar (PER)
-- FC 's-Gravenzande
-- FC 08 Villingen
+- FC 2 Rives 82
+- FC 4 Rivières 70
 - FC 93 Bobigny
 - FC Aarau
 - FC Admira Wacker
@@ -557,50 +725,60 @@
 - FC Ajka
 - FC Ajoie-Monterri
 - FC Alashkert (ARM)
+- FC Alberes Argelès
 - FC Alberschwende
 - FC Allobroges Asafia
 - FC Alpendorada
 - FC Altstätten
 - FC Alverca
 - FC Andorra
+- FC Andréa Macairois
+- FC Atlantique Vilaine
 - FC Baden
 - FC Balzers
 - FC Balzers II
 - FC Balzers III
 - FC Barreirense
+- FC Biars-Bretenoux
 - FC Biel/Bienne
 - FC Bihor Oradea
 - FC Black Stars Basel
 - FC Blau Weiß Linz
+- FC Bogny
+- FC Bords-de-Saône
 - FC Bosporus
-- FC Bourgoin-Jallieu
 - FC Breitenrain Bern
 - FC Bressuire
 - FC Buchs AG
 - FC Bulle
 - FC CSL
 - FC Castrense
+- FC Challans
 - FC Champel
+- FC Chaponnay-Marennes
 - FC Chaumont
+- FC Chauray
 - FC Chiasso
 - FC Chomutov
+- FC Chusclan-Laudun-l'Ardoise (8)}}
+- FC Claira/St Laurent
 - FC Collina d'Oro
 - FC Comtal
 - FC Corvinul Hunedoara
 - FC Corvinul Hunedoara (ROU)
 - FC Courtételle
+- FC Côte Bleue
+- FC Dahlenheim
 - FC Dardania Lausanne
 - FC De Bilt
-- FC Den Bosch
 - FC Deutschkreutz
 - FC Dietikon
-- FC Dordrecht
 - FC Dornbirn
 - FC Drava Ptuj
+- FC Dutemple
 - FC ESPM
 - FC Echallens
-- FC Emmen
-- FC Espaly
+- FC Essartais
 - FC Felgueiras 1932
 - FC Ferreiras
 - FC Fief-Gesté
@@ -609,6 +787,7 @@
 - FC Freyming
 - FC Frutigen
 - FC Gambarogno-Contone
+- FC Geispolsheim 01
 - FC Genolier-Begnins
 - FC Gladsaxe
 - FC Gleisdorf 09
@@ -616,7 +795,6 @@
 - FC Grandvillars
 - FC Gratkorn
 - FC Greifensee
-- FC Gueugnon
 - FC Gunzwil
 - FC Hatvan
 - FC Haute-Ajoie
@@ -627,72 +805,110 @@
 - FC Hertha Wels
 - FC Hettange Grande
 - FC Hlučín
+- FC Hégenheim
 - FC Juniors OÖ
 - FC Kitzbühel
+- FC Kronenbourg Strasbourg
 - FC Kufstein
 - FC Kuřim
 - FC Kvasice
 - FC Kyustendil
 - FC La Chaux-de-Fonds
+- FC La Tour-St Clair
 - FC Langenegg
 - FC Langenthal
+- FC Langlade
 - FC Lendorf
-- FC Lisse
+- FC Lescar
+- FC Liancourt-Clermont
+- FC Lourdais XI
+- FC Lunéville
 - FC Malcantone
 - FC Marchfeld Donauauen
 - FC Marchfeld Mannsdorf
-- FC Marmande 47
-- FC Martigues
+- FC Marssac-Rivières-Senouillac Rives du Tarn
 - FC Mauerwerk
 - FC Mendrisio
 - FC Meyrin
 - FC Monthey
+- FC Montlouis
+- FC Morteau-Montlebon
+- FC Métropole Troyenne
 - FC Nakskov
 - FC Noah (ARM)
-- FC Oberneuland
+- FC Nogentais
+- FC Nueillaubiers
+- FC Obermodern
 - FC Oborishte
 - FC Oliveira do Hospital
 - FC Onex
+- FC Ouest Tourangeau
 - FC PRJ
 - FC Paradiso
+- FC Pays Argentonnais
 - FC Penafiel
 - FC Pinzgau Saalfelden
+- FC Plessis-Robinson
 - FC Politehnica Iași
+- FC Pontcharra Saint-Loup
 - FC Porrentruy
+- FC Porto Portugais Amiens
 - FC Porto Portugais d'Amiens
 - FC Printse-Nendaz
 - FC Prishtina Bern
 - FC Písek
+- FC Quarouble
+- FC Quimperlois
+- FC Quimperlois 29
 - FC Raismes
 - FC Rapperswil-Jona
 - FC Red Star Zürich
 - FC Regensdorf
-- FC Rijnvogels
+- FC Rhône Vallées
+- FC Riom
+- FC Riomois
+- FC Roche-Saint-Genest
 - FC Rokycany
 - FC Roskilde
+- FC Rossfeld
+- FC Rousset-Ste Victoire
 - FC Ruggell
 - FC Ruggell II
+- FC Saint-Amand
 - FC Saint-Blaise
 - FC Saint-Cyr Collonges
-- FC Saint-Lô Manche
+- FC Saint-Cyr Collonges au Mont d'Or
+- FC Saint-Doulchard
+- FC Saint-Martin-lèz-Tatinghem
+- FC Saint-Meziery
+- FC Saint-Médard-en-Jalles
+- FC Saint-Paul-en-Jarez
+- FC Sarrebourg
 - FC Savièse
 - FC Schaan
 - FC Schaan II
 - FC Schaffhausen
 - FC Schattdorf
+- FC Schweighouse-sur-Moder
 - FC Schönenwerd-Niedergösgen
 - FC Sellier & Bellot Vlašim
 - FC Serpa
+- FC Serquigny Nassandres
 - FC Serquigny-Nassandres
+- FC Seyssins
 - FC Slovan Rosice
+- FC Soleil Bischheim
 - FC Solothurn
 - FC Stade Nyonnais
 - FC Stadlau
+- FC Still 1930
 - FC Strání
 - FC Subingen
 - FC Suhr
+- FC Tartas-St Yaguen
 - FC Teutonia 05
 - FC Thun Berner Oberland
+- FC Tinténiac Saint-Domineuc
 - FC Tirsense
 - FC Trenkwalder Admira
 - FC Triesen
@@ -700,16 +916,18 @@
 - FC Triesen III
 - FC Triesenberg
 - FC Triesenberg II
+- FC Trémery
 - FC Tuggen
 - FC Unirea Alba Iulia
 - FC Ursy
 - FC Vaduz II
 - FC Vaduz III
+- FC Val Lyonnais
 - FC Valdahon Vercel
-- FC Vesoul
+- FC Valdaine
+- FC Vallée de la Gresse
 - FC Viktoria 1889 Berlin
 - FC Vizela
-- FC Volendam
 - FC Vratimov
 - FC Wallbach
 - FC Wettswil-Bonstetten
@@ -721,12 +939,15 @@
 - FC Yantra
 - FC Zell am See
 - FC Zlínsko
+- FC Éloyes
+- FC Équeurdreville-Hainneville
 - FC-Astoria Walldorf
 - FCB Magpies (GIB)
 - FCE Mérignac Arlac
-- FCM Aubervilliers
+- FCE Mérignac-Arlac
+- FCF La Neuvillette-Jamin
 - FCM Traiskirchen
-- FCSR Obernai
+- FCO Firminy Insersport
 - FCV Dender EH
 - FK Admira Praha
 - FK Arendal
@@ -754,7 +975,6 @@
 - FK Motorlet Praha
 - FK Oleksandriya (UKR)
 - FK Olympie Březová
-- FK Pirmasens
 - FK Pěnčín-Turnov
 - FK Přepeře
 - FK Příbram
@@ -770,40 +990,45 @@
 - FK Vidar
 - FK Ørn-Horten
 - FK Ústí nad Labem
-- FSV Salmrohr
+- FU Narbonne
 - FV Austria XIII
 - FV Engers 07
-- FV Illertissen
-- Fabril do Barreiro
 - Famos Hrasnica
 - Famos Vojkovići
 - Fana IL
 - Farnborough FC
-- Fatih Karagümrük
 - Fatsa Belediyespor
 - Fehérvár FC
 - Fehérvár FC (HUN)
-- Feralpisalò
+- Ferreira das Aves
+- Ferreira de Aves
 - Ferroviária SP
-- Fethiyespor
 - First Vienna FC
 - Fjölnir Reykjavík
 - Fjøra FK
+- Flamengos
 - Flekkerøy IL
 - Floridsdorfer AC
 - Follo FK
-- Forest Green Rovers
+- Football Mont-Pilat
+- Forjães
 - Fortaleza CE
 - Fortaleza EC
 - Fortaleza EC (BRA)
-- Forum Sport
+- Fortuna Wormerveer
+- Fougères
+- Fougères AGL
+- Fougères AGLD
+- Foz
 - Fram Larvik
 - Fratria Varna
 - Fredericia fF
 - Frederiksberg BK
 - Fremad Amager
 - Frenstat p. R.
+- Freyming
 - Frigg Oslo FK
+- Frontignan AC
 - Future FC
 - Fylkir Reykjavík
 - Fálkar
@@ -814,82 +1039,78 @@
 - GD Lagoa
 - GD Peniche
 - GFA Rumilly Vallières
+- GRAP
 - GSD Ambrosiana
-- GVVV
-- Gainsborough Trinity
 - Gamle Oslo FK
+- Gavionenses
+- Gaziemir
 - Gazélec FC Ajaccio
-- Gelbison
-- Germania Halberstadt
+- Gelecek Siirt 56
+- Gemlik Sümerbey
 - Ghazl Al Mehalla
-- Giresunspor
+- Ginásio Figueirense
 - Girondins Bordeaux
 - Give Fremad
+- Gières
 - Gloria Buzău
+- Glória do Ribatejo
 - Godoy Cruz
 - Goiás GO
 - Gondomar SC
+- Gouveia
+- Graciosa
+- Grand Calais Pascal FC
+- Grand-Quevilly FC
 - Grorud IL
 - Grêmio Novorizontino SP
 - Grótta
+- Guadalupe
 - Guangzhou Evergrande
+- Guarda Desportiva
 - Guarda FC
 - Gug BK
+- Guipavas GdR
 - Guiseley AFC
+- Guéret
 - Gyirmót FC
 - Gödöllői SK
+- Gölespor
 - Gørslev IF
+- Güzide Gebze Spor Kulübü
 - HB Køge
 - HBC Heemstede
-- HHC Hardenberg
 - HNK Kruševo
 - HSC'21
-- HSV Hoek
-- HVV Hollandia
+- Hacettepe 1945
 - Hafnir
+- Hakkari Zapspor
 - Halifax Town
 - Hamar
 - Hamburg Eimsbütteler BC
 - Hamilton Academical
 - Hamna IL
-- Hampton & Richmond Borough
 - Hana IL
 - Hanácká Slávia Kroměříž
 - Haras El Hodood
-- Harborough Town
-- Haringey Borough
-- Harkemase Boys
 - Haro Deportivo
-- Harrogate Town
-- Harrow Borough
 - Harstad IL
 - Harta SE
-- Hartlepool United
 - Hassania US Agadir
-- Hatayspor
 - Haukar Hafnarfjörður
-- Hauts Lyonnais
-- Havant & Waterlooville
-- Hayes & Yeading United
 - Hebar Pazardzhik
 - Hebei China Fortune
-- Hednesford Town
 - Hellerup IK
-- Helmond Sport
-- Heracles Almelo
+- Hendekspor
 - Hereford FC
-- Hereford United
 - Herlev IF
 - Herlufsholm GF
 - Hillerød GI
-- Hitchin Town
 - Hobro IK
 - Hokkaido Consadole Sapporo
 - Holbæk B&I
 - Holstebro BK
 - Horsham FC
 - Houilles AC
-- Huracán Melilla
 - Hvidovre IF
 - Hvíti riddarinn
 - Hódmezővásárhely FC
@@ -904,7 +1125,6 @@
 - IF Lyseng
 - IF Vestri
 - III. Kerületi TVE
-- IJsselmeervogels
 - IK Junkeren
 - IL Bjarg
 - IL Brodd
@@ -917,29 +1137,36 @@
 - Igdir FK
 - Igman Konjic
 - Iliria Solothurn
+- Illkirch Graffenstaden
 - Inegölspor
 - Innstrandens IL
 - Inter Club d'Escaldes (AND)
 - Inter de Madrid
+- Iracoubo
 - Ishøj IF
 - Ismaily
+- Isparta 32
 - Isparta 32 SK
-- JA Drancy
+- Isparta 32 Spor
+- JA Biarritz
+- JA Isle
 - JD Lajense
 - JK Tallinna Kalev (EST)
-- JS Saint-Pierroise
+- JS Coulaines
+- JS Douvres
+- JS Sireuil
 - JS Soualem
+- JSC Bellevue Nantes
 - Jadran Dekani
+- Jeunesse Villenave
 - Jiskra Ústí nad Orlicí
 - Jiāngsū Sūníng
-- Jove Español
-- Juliana '31
 - Jura Dolois
-- Jura Sud
-- Juventud Torremolinos
+- Juventus de Papus
 - Jyllinge FC
 - Júbilo Iwata
 - K Beerschot VA
+- K.Çekmece Sinopspor
 - KA Akureyri
 - KA Akureyri (ISL)
 - KAS Eupen
@@ -954,32 +1181,39 @@
 - KFS Vestmannaeyjar
 - KH Hlídarendi
 - KSE Iváncsa
-- KSV Baunatal
 - KSV Superfund
 - KV Oostende
 - KV Vesturbæjar
-- Kahramanmaraşspor
+- Kahramanmaraş İstiklalspor
+- Kahta 02
+- Kahta 02 Spor
+- Kampong
 - Kapfenberger SV 1919
 - Kaposvári RFC
 - Karabük İdmanyurdu Spor
-- Karacabey Belediyespor
+- Karadeniz Ereğli 1980
+- Karadeniz Ereğli Belediye
 - Karaköprü Belediyespor
+- Karaman Belediyespor
 - Karaman FK
+- Karaman Futbol Kulübü
 - Karcag SE
 - Karlslunde IF
+- Kars 36
+- Kars 36 Spor
 - Karşıyaka SK
-- Kastamonuspor
 - Kastrup BK
-- Kayserispor
 - Kazincbarcika BSC
 - Kecskeméti TE
 - Kelen SC
 - Kelkit Hürriyetspor
-- Kepez Belediyespor
-- Kettering Town
-- Keçiörengücü
-- Kidderminster Harriers
+- Kepezspor
+- Kepezspor FAŞ
+- Kestel Belediyespor
+- Kestelspor
+- Keşapspor
 - Kilis Belediyespor
+- Kilis Birlikgücü
 - Kilis Sebat Gençlik
 - King's Lynn
 - Kingstonian FC
@@ -989,100 +1223,140 @@
 - Kolding Boldklub
 - Kolding IF
 - Kongsvinger IL
-- Koninklijke HFC
 - Konnerud IL
 - Kormákur/Hvöt
 - Korotan Prevalje
-- Kozakken Boys
+- Kozan Spor FK
 - Kozármisleny SE
 - Kristiansund BK
 - Kría
-- Kuşadasıspor
+- Kumluca Belediyespor
+- Kurtalanspor
 - Kvik Halden
 - Kvik Trondheim
 - KÁ Ásvellir
 - Küçükçekmece Sinopspor
-- Kırklarelispor
-- Kırıkkale FK
+- Kırıkkalegücü
+- Kırşehir Belediyespor
+- Kırşehir Futbol
+- Kırşehir Futbol SK
+- Kırşehir Futbol Spor Kulübü
+- L'Union Saint-Jean
 - L'Union Saint-Jean FC
+- LC Bretteville-sur-Odon
 - LFC Lourosa
 - LKB-Gistrup
 - LUIF
+- La Brède FC
+- La Chapelle Montgermont
+- La France d'Aizenay
+- La Gacilly
+- La Suze-sur-Sarthe
+- La Suze-sur-Sarthe FC
+- Lajense
 - Lamia
 - Lancy FC
+- Langon FC
+- Lanusei
 - Las Rozas CF
-- Le Puy Foot 43
+- Le Blanc-Mesnil
+- Le Havre Caucriauville Sportif
+- Le Mée Sports
+- Le Touquet ACFCO
 - Le Touquet-Paris-Plage AC
 - Leiknir Reykjavík
+- Leiria Marrazes
+- Leiria e Marrazes
 - Leixões SC
 - Lemming IF
 - Lempdes SF
 - Leotar Trebinje
+- Les Sables
 - Levanger FK
 - Liancourt Clermont
+- Liffré
+- Lille Sud
 - Lillehammer FK
 - Limbuš Pekre
+- Limens JSA
 - Livingston FC
-- Lleida Esportiu
 - Lobos BUAP
 - Lokomotiv Mezdra
 - Lokomotiv Moskva
 - Lokomotiv Moskva (RUS)
-- Louletano
+- Lormont
+- Luc Primaube FC
 - Luneville
 - Lusitano GC
 - Lysekloster IL
+- Lège Cap Ferret
 - Léttir
 - Lørenskog IF
-- Lüneburger SK Hansa
+- MASV
 - MC El Bayadh
 - MFK Chrudim
 - MFK Havířov
 - MFK Karviná
 - MFK Vyškov
-- MKE Ankaragücü
+- MJEP Cormontreuil
 - MNK Izola
 - MOL Vidi FC
 - MOS Caen
+- MOS-3 Rivières FC
 - MTV Eintracht Celle
-- MVV
-- Macclesfield Town
 - Maghrib de Fès
-- Maidenhead United
-- Maidstone United
+- Magny
+- Magny Renaussance S
+- Mainvilliers
+- Maisons Alfort FC
+- Maladrerie OS
+- Malatya Arguvan Bld.
+- Malatya Arguvanspor
+- Malatya Yeşilyurtspor
 - Maldon & Tiptree FC
-- Manisa FK
 - Manises CF
+- Manteigas
 - Marco
+- Marcoussis Nozay La-Ville-du-Bois FC
 - Mardin 1969 SK
-- Maria da Fonte
+- Mardin Fosfat Spor
+- Mareuil SC
 - Marignane Gignac
 - Marine AFC
 - Mariánské Lázně
+- Matamourisquense
 - Matsumoto Yamaga
+- Maubeuge
+- Mazıdağı Fosfat
+- Mazıdağı Fosfat SK
 - Mazıdağı Fosfatspor
+- Mação
 - Medvode
 - Meizhou Hakka
 - Melbo IL
 - Melhus IL
-- Melilla CD
-- Menemen Belediyespor
-- Menemen FK
-- Merthyr Town
 - Meteor Praha VIII
-- Metropolitan Police
 - Mezőkövesdi SE
 - Mezőörs KSE
 - Middelfart Boldklub
 - Miengo FC
+- Minas Argozelo
 - Minaur Baia Mare
 - Minyor Pernik
+- Mirandês
 - Mjøndalen IF
 - Mladost Solina
+- Moimenta da Beira
+- Moitense
 - Monarcas Morelia
-- Moncarapachense
 - Monori SE
+- Mons-en-Barœul
+- Montdidier AC
+- Monte do Trigo
+- Montecatini
 - Montilla CF
+- Montreuil
+- Montreuil FC
 - Monção
 - Mora CF
 - Morecambe FC
@@ -1091,12 +1365,14 @@
 - Mosjøen IL
 - Mosonmagyaróvár
 - Moss FK
+- Mosteirense
 - Moura Atletico
-- Muğlaspor
+- Muş 1984 Muşspor
+- Muş Spor Kulübü
 - Muşspor
+- Mérignac
 - Móstoles CF
 - N.N.
-- NAC Breda
 - NB Bornholm
 - NC Magra
 - ND Beltinci
@@ -1107,6 +1383,7 @@
 - ND Mozirje
 - ND Primorje
 - ND Renče
+- NDC Angers
 - NHHI
 - NK Adria
 - NK Arne Tabor
@@ -1189,158 +1466,216 @@
 - NK Žalec
 - NK Žepče
 - NK Žiri
+- NWC
 - Nagykanizsa FC
 - Nalón CF
-- Nantwich Town
 - Nardo FK
 - National Bank SC
 - Nazillispor 1984
-- Needham Market
 - Neisti Djúpivogur
 - Nerashté Ballerup
 - Neuchâtel Xamax FCS
+- Nevşehir Belediyespor
+- Niğde Belediyesi Spor
 - Niğde Belediyesispor
+- Noisy-le-Grand FC
 - Nordfalsters FB
 - Nordstrand IF
 - Notodden FK
+- Nuova Monterosi
 - Nykøbing FC
 - Náxara CD
 - Næsby BK
 - Næstved BK
 - Nørresundby FB
-- O Elvas
+- O Grandolense
+- OC Cesson
 - OC Cesson-Sévigné
 - OKS
-- ONS Sneek
+- OL Saint-Liguaire Niort
+- OL St Liguaire Niort
+- OM Cambrai Amérique
+- OS Aire-sur-la-Lys
+- OS Fives
+- OWIOS
 - Odder IGF
 - Odds BK
 - Oita Trinita
 - Olde Veste '54
 - Olimpija Dolga vas
+- Oliveira de Frades
+- Olympique Adamois
 - Olympique Akbou
-- Olympique Alès
 - Olympique Charleville Prix AM
-- Olympique Saumur
+- Olympique Lumbrois
+- Olympique Marcquois
+- Olympique Marcquois Football
+- Olympique Pavillais
+- Olympique St Marcellin
+- Olympique Strasbourg
+- Olympique Villefontaine
 - Olympique de Safi
-- Olympique de Valence
-- Olímpico Montijo
 - Omonia 29is Maiou
+- Onet-le-Château
+- Onet-le-Château Football
 - Ontiñena CF
 - Operário Ferroviário PR
 - Oppsal IF
-- Orduspor 1967
+- Orduspor 1967 SK
+- Orvault
+- Orvault SF
 - Os Belenenses
-- Os Marialvas
+- Os Gavionenses
 - Os TF
+- Osmaneli
+- Osmaniyespor
 - Osmaniyespor 2011
-- Osmanlıspor FK
-- Oxford City
+- Osmaniyespor FK
 - Oğuzhanspor
 - PAEEK
 - PAS Giannina
+- PD Ergué-Gabéric
 - PFC Beroe
 - PFC Montana
 - PO Achyronas-Onisilos
 - PSFC Chernomorets
+- Pagny-sur-Moselle
 - Paide Linnameeskond (EST)
+- Paimpol
+- Paivense
+- Pamandzi SC
+- Pampilhosense
 - Panionios GSS
 - Panserraikos
+- Parada
 - Paradou AC
-- Parla Escuela
 - Patronato de Paraná
 - Pays de Cassel
 - Paysandu PA
-- Pazarspor
-- Paços de Ferreira
-- Pendikspor
-- Penya Independent
+- Pedroso
+- Pedrógão de São Pedro
+- Penedo Gordo
 - Penybont FC (WAL)
 - Pevidém SC
-- Peña Deportiva
 - Peña Sport FC
 - Pirin Blagoevgrad
-- Playas de Sotavento
+- Plancoët-Arguenon FC
+- Ploufragan FC
+- Plougastel FC
+- Plouvorn
+- Plouzané AC
+- Plouzané ACF
+- Polatlı 1926
 - Polatlı 1926 SK
+- Polatlı 1926 Spor
 - Polet Sveti Duh
 - Police nad Metují
+- Pontcharra Saint-Loup
 - Pors Grenland
 - Portimonense SC
+- Porto da Cruz
+- Portugais d'Amiens
 - Povltavská FA
+- Prado
+- Praia Milfontes
+- Praia de Milfontes
+- Prainha
 - Putnok VSE
 - Pápai PFC
 - Pécsi MFC
+- Périgny
 - Qingdao Hainiu
 - Qingdao Huanghai
 - Qingdao West Coast
-- Quick Boys
 - Quick'20
-- Quintanar del Rey
 - RB Bragantino
 - RB Keflavík
 - RB Linense
-- RC Calais
+- RC Chambéry
+- RC Champigneulles
+- RC Doullens
 - RC Labourse
-- RC Roubaix
+- RC Lons-le-Saunier
+- RC Rannée-La Guerche-Drouges
+- RC Saint-Josep
 - RC Saint-Joseph
-- RCO Agde
+- RC Salouël
 - RFCU Luxemburg (LUX)
-- RKAV Volendam
 - RKAVV Leidschendam
-- RKC Waalwijk
-- RKVV DEM
+- RKSV Bekkerveld
+- RKSV Cluzona
+- RKSV Groen Wit
+- RKSV Heeze
+- RKSV Mierlo-Hout
+- RKSV Wittenhorst
+- RKVV Best Vooruit
+- RKVV Erp
+- RKVV Sportclub '25
+- RKVV Zwaluw VFC
+- RS Magny
+- RSV Eintracht
 - RSV Eintracht 1949
-- RSV Meinerzhagen
 - Rabo Peixe
 - Racing Murcia FC
 - Racing Rioja CF
-- Ramsgate
 - Rana FK
 - Ranheim IL
 - Rapid Psáry
 - Raufoss IL
-- Rayo Vallecano
-- Rayo Vallecano (ESP)
-- Rayo Vallecano de Madrid
 - Ready Fotball
 - Real Titánico
+- Rebordelo
 - Rebordosa AC
 - Red Bull Bragantino
+- Redondense
 - Remo PA
+- Rennes Brequigny
 - Reynir Sandgerði
+- Rezzato
+- Rhône Crussol Foot 07
 - Ridabu IL
-- Rijnsburgse Boys
 - Rindal IL
 - Ringkøbing IF
 - Ringsted IF
-- Roda JC Kerkrade
-- Rohda Raalte
+- Rio Maior
+- Rio Tinto
+- Riviera FC
+- Roannais Foot 42
+- Rochefort FC
 - Roltek Dob
 - Ross County FC
-- Rostocker FC
-- Rot-Weiß Koblenz
-- Rotlet Molinar
+- Rostrenen
 - Rotor Volgograd
 - Royal Excel Mouscron
 - Rudar Trbovlje
 - Rudar Velenje
 - Ruffiac Malestroit Foot
-- Rushall Olympic
 - Råde IL
+- Réding
+- Régua
+- S. João de Ver
+- SA Le Quesnoy
 - SA Mérignac
+- SA Sézanne
+- SAG Cestas
 - SAK Klagenfurt
-- SBV Vitesse
+- SC 't Zand
+- SC Anduze
 - SC Anduzien
+- SC Bailleulois
 - SC Brühl
 - SC Cham
 - SC Coimbrões
 - SC Emmen
 - SC Farense
 - SC Ferreira do Zêzere
-- SC Genemuiden
 - SC Kalsdorf
 - SC Kriens
+- SC Le Rheu
+- SC Locminé
 - SC Lusitânia
 - SC Magna Wiener Neustadt
+- SC Massay
 - SC Neusiedl/See 1919
 - SC Pinkafeld
 - SC Pombal
@@ -1352,6 +1687,7 @@
 - SC Schwyz
 - SC Sopron
 - SC St. Tönis
+- SC Susteren
 - SC São João Vêr
 - SC Team Wiener Linien
 - SC Vila Real
@@ -1365,7 +1701,6 @@
 - SD Leioa
 - SD Solares
 - SD Tarazona
-- SDC Putten
 - SF Grei
 - SFC Neuilly-sur-Marne
 - SFC Opava
@@ -1395,54 +1730,76 @@
 - SKN St. Pölten
 - SKU Amstetten
 - SN Notaresco
-- SO Romorantin
+- SO Pont-de-Chéruy
+- SP Milizac
 - SP Tre Fiori (SMR)
 - SPAL 2013 Ferrara
 - SR
 - SR Delémont
+- SR Kaysersberg
+- SR Saint-Dié Kellermann
 - SS Tritium 1908
 - SS Virtus (SMR)
 - SSD Città di Teramo
-- SSV Jeddeloh
+- SSEP Hombourg-Haut
 - SSV Jeddeloh II
 - SU Dives Cabourg
 - SV 19 Straelen
-- SV Drochtersen/Assel
+- SV Bon Boys
+- SV De Foresters
+- SV Deltasport
+- SV Den Hoorn
 - SV Gloggnitz
 - SV Grödig
 - SV Hall
-- SV Hemelingen
 - SV Horn
 - SV Höngg
+- SV Kampong
 - SV Laar
 - SV Lafnitz
 - SV Leobendorf
-- SV Linx
+- SV Marvilde
 - SV Mattersburg
-- SV Meerssen
 - SV Neuberg
-- SV Oberachern
-- SV Poortugaal
+- SV Nieuwkoop
 - SV Schaffhausen
 - SV Seekirchen
-- SV Spakenburg
 - SV St. Jakob/Rosental
 - SV Straßwalchen
 - SV Stripfing/Weiden
 - SV TOGB
 - SV Todesfelde
-- SV Urk
+- SV Walcheren
 - SV Wallern
 - SV Westfalia Rhynern
 - SV Wörgl
 - SVBO
+- SVC'08
 - SVG Reichenau
-- SVV Scheveningen
-- Sablé FC
+- SVOD '22
+- Sabugal
 - Sagan Tosu
+- Saint Sébastien FC
+- Saint-Amand
+- Saint-Amand FC
+- Saint-Aubin-Guérande Football
+- Saint-Brice FC
+- Saint-Christophe
 - Saint-Colomban Locminé
-- Saint-Denis FC
-- Sakaryaspor
+- Saint-Cyr Collonges
+- Saint-Denis US
+- Saint-Jean Beaulieu
+- Saint-Michel FC 91
+- Saint-Nazaire
+- Saint-Ouen l'Aumône
+- Saint-Philbert La Réorthe La Jaudonnière
+- Saint-Philbert-de-Grand-Lieu
+- Saint-Pierre Milizac
+- Saint-Pierre de Milizac
+- Saint-Renan
+- Saint-Saturnin Arche
+- Saint-Sauveur
+- Sampedrense
 - San Antonio Bulo Bulo (BOL)
 - San Fernando CD
 - San Martín de San Juan
@@ -1451,36 +1808,46 @@
 - Sandinenses
 - Sandnes Ulf
 - Sanfrecce Hiroshima
+- Santa Eulália
+- Santa Marta de Penaguião
+- Santiago
+- Sapanca Gençlikspor
 - Sarıyer SK
 - Sauveteurs Brivois
 - Sayana Haskovo
 - Scarborough Athletic FC
+- Schirrhein
 - Schwarz-Weiß Bregenz
-- Schwarz-Weiß Rehden
-- Scunthorpe United
+- Sebat Gençlik
+- Sebat Gençlik SK
+- Sebat Gençlikspor
+- Sebatspor
 - Selaya FC
+- Sendim
 - Sepsi OSK
 - Septemvri Sofia
-- Serik Belediyespor
 - Sertanense FC
+- Serzedo
 - Sevilla Atlético
 - SfB-Oure FA
 - Shakhtar Donetsk (UKR)
 - Shenzhen FC
 - Shenzhen Peng City
-- Sheppey United
 - Shijiazhuang Ever Bright
 - Shonan Bellmare
 - Sieger EF
 - Signal FC Bernex-Confignon
+- Siirt İl Özel İdare
+- Silifke Belediye Spor
 - Silifke Belediyespor
-- Silivrispor
+- Sincan Belediye Ankaraspor
+- Sincan Belediyespor
 - Sindri Höfn
-- Sivasspor
+- Sinopspor
+- Sintra Football
 - Sivasspor (TUR)
 - Skedsmo FK
 - Skeid Fotball
-- Skelmersdale United
 - Skive IK
 - Skjern GF
 - Skjervøy IK
@@ -1492,7 +1859,6 @@
 - Sloboda Novi Grad
 - Sloboda Tuzla
 - Sloga Doboj
-- Slough Town
 - Slovan Bratislava (SVK)
 - Slovan Bzenec
 - Slovan Ljubljana
@@ -1503,43 +1869,51 @@
 - Sokol Hostouň
 - Sokol Tasovice
 - Sokol Živanice
-- Solihull Moors
 - Solrød FC
-- Somaspor
 - Soroksár SC
 - Sortland IL
 - Sotra SK
 - South Shields FC
-- Southend United
 - Southport FC
 - Spaeri FC (GEO)
-- Sparta Nijkerk
 - Spartak Soběslav
 - Spartakos Kitiou
 - Spjelkavik IL
 - Sport Recife PE
-- Sporting Covilhã
 - Sporting Lokeren
-- Sportlust '46
+- Sporting de Lourel
+- Sporting de Viana do Alentejo
 - Spyrnir
+- Squadra Valincu Alta-Rocca Rizzanese
+- St Amand FC
+- St Brice FC
+- St Orens FC
 - St-Pierre de Milizac
-- St. Albans City
 - St. Joseph's FC (GIB)
+- St. Marta de Penaguião
 - Stabæk IF
-- Stade Beaucairois
 - Stade Béthunois
+- Stade Béthunois FC
+- Stade Castelbourgeois
 - Stade Lausanne-Ouchy
+- Stade Mayennais FC
 - Stade Paimpolais
-- SteDoCo
+- Stade Paimpolais FC
+- Stade Pontivyen
+- Stade Portelois
+- Stade Sottevillais CC
+- Stade Ygossais
+- Stella Maris Douarnenez
+- Still-Mutzig
 - Stokkseyri
 - Stourbridge FC
-- Stratford Town
 - Strindheim IL
 - Strømmen IF
 - Strømsgodset IF
 - Stupčanica Olovo
+- Sultanbeyli Bld.
 - Sundby BK
-- Sutton United
+- Suvermez Kapadokyaspor
 - Svatovac Poljice
 - Svebølle B&I
 - Sverresborg IF
@@ -1548,58 +1922,61 @@
 - Szentlőrinc SE
 - Szombathelyi Haladás
 - Sárvár FC
+- São Martinho
+- São Roque
+- São Roque Açores
 - Sædding/Guldager
+- Séné FC
+- Söke 1970
+- Söğütspor
 - Sønderborg Fremad
 - TA Rennes
-- TEC VV
 - TJ Jiskra Domažlice
 - TJ Jiskra Rýmařov
 - TJ Ligmet Milin
 - TJ Sokol Velké Hamry
 - TJ Start Brno
 - TJ Tatran Bohunice
-- TOP Oss
 - TSC Bačka Topola (SRB)
-- TSG Balingen
-- TSG Neustrelitz
-- TSV Havelse
 - TSV Schott Mainz
 - TSV St. Johann
-- TSV Steinbach Haiger
+- Talasgücü Belediyespor
 - Tamworth FC
 - Tarpa SC
 - Tarup-Paarup IF
 - Tatabánya FC
 - Tatran Ždírec nad Doubravou
-- Taunton Town
+- Tatvan Gençlerbirliği
 - Tehnotim Pesnica
 - Teie IF
 - Testvériség SE
 - Thisted FC
 - Thorlákur FC
-- Thouars Foot 79
 - Tianjin Tianhai
+- Tire 2021
 - Tire 2021 FK
 - Tiszafuredi VSE
 - Tiszakécske
 - Tobyl Kostanay (KAZ)
 - Tokat Belediye Plevnespor
-- Tonbridge Angels
-- Torquay United
+- Tokat Belediyespor
+- Tokat Bld Plevnespor
+- Torcatense
+- Torres Novas
+- Torul Belediyespor
 - Torvastad IL
+- Toulouse Métropole FC
+- Toulouse Saint-Jo
+- Trancoso
+- Tremblay FC
 - Troglav Livno
 - Tromsdalen UIL
 - Trygg/Lade
 - TuS Bad Gleichenberg
-- TuS Bersenbrück
-- TuS Dassendorf
-- TuS Erndtebrück
-- TuS Koblenz
 - TuS Makkabi Berlin
-- Turgutluspor
 - Turégano CF
 - Türk Metal 1963
-- Türkgücü München
+- UA Niort St Florent
 - UCAM Murcia CF
 - UD Alzira
 - UD Barbadás
@@ -1619,7 +1996,8 @@
 - UE Llagostera
 - UE Rubí
 - UE Vic
-- UF Mâconnais
+- UL Plantières Metz
+- UL Rombas
 - UM Escobedo
 - UMF Afturelding
 - UMF Einherji
@@ -1629,33 +2007,75 @@
 - UMF Skallagrímur
 - UMF Tindastóll
 - UP Langreo
-- US Alençon
+- US Annecy-le-Vieux
+- US Avize-Grauves
 - US Biskra
+- US Blavozy
+- US Blériot-Plage
 - US Bolbec
 - US Breno
-- US Chantilly
-- US Colomiers
+- US Camon
+- US Castanéenne
+- US Chauny
+- US Cheminots Paray
+- US Choisy-au-Bac
+- US Châteaugiron
 - US Couzeix-Chaptelat
 - US Crépy-en-Valois
+- US Escaudain
+- US Esquelbecq
+- US Feillens
+- US Fougères
+- US Grégorienne
+- US Ittenheim
+- US La Baule-Le Pouliguen
+- US La Charité
+- US Le Pays du Valois
+- US Liffré
+- US Lège Cap Ferret
+- US Maubeuge
+- US Mineurs Waziers
 - US Monnaie
-- US Montagnarde
+- US Montreuil-sur-Mer
+- US Mozac
+- US Nogent
 - US Nousseviller
 - US Noyelles-sous-Lens
+- US Oberlauterbach
+- US Oberschaeffolsheim
 - US Pays Saint-Omer
+- US Pays de Saint-Omer
+- US Perros Louannec
+- US Perros-Louannec
+- US Philbertine Football
 - US Philibertine
+- US Philibertine Football
+- US Pont Sainte-Maxence
+- US Provin
 - US Raon-l'Etape
-- US Saint-Malo
-- US Sarre-Union
+- US Reipertswiller
+- US Rungis
+- US Saint-Flour
+- US Saint-Galmier-Chambœuf
+- US Saint-Maurice Loos-en-Gohelle
+- US Saint-Maximin
+- US St Maximin
+- US St Sernin-du-Bois
 - US Thionville-Lusitanos
-- USC Corte
+- US Trégunc
+- US Téteghem
+- US Vandœuvre
+- US Vermelles
+- US Villejuif
+- USC Paray-Foot
 - USC Paredes
-- USSA Vertou
+- USE Couzeix-Chaptelat
+- USM Senlis
+- USM Senlisienne
 - USV Allerheiligen
-- USV Elinkwijk
 - USV Eschen/Mauren
 - USV Eschen/Mauren II
 - USV Eschen/Mauren III
-- USV Hercules
 - USV Mettersdorf
 - USV Scheiblingkirchen-Warth
 - USV St. Anna
@@ -1663,9 +2083,10 @@
 - Ullern IF
 - Unami CP
 - Union Carl Berner
+- Union Cosnoise Sportive
 - Union Edelweiß Linz
-- Union Fürstenwalde
 - Union Gurten
+- Union Saint-Estève Espoir Perpignan Méditerannée Métropole
 - Union Vöcklamarkt
 - Unirea Slobozia
 - Unirea Ungheni
@@ -1675,69 +2096,81 @@
 - União Santarém
 - União Sintrense
 - União Torreense
-- Unión Adarve
+- União de Gavinhos
 - Unión Club Ceares
 - Unión Magdalena
-- Unión Zona Norte
 - Utebo FC
 - Utrera CD
-- Uşakspor
+- Uşak Spor A.Ş.
+- VEV '67
 - VSK Aarhus
-- VV Capelle
+- VV Brielle
+- VV Bunde
 - VV DOVO Veenendaal
-- VV Eemdijk
-- VV GOES
+- VV DVO
 - VV Geldrop/AEK
-- VV Gemert
-- VV Heerjansdam
-- VV Katwijk
-- VV Kloetinge
+- VV Hoogezand
 - VV Kolping Boys
-- VV Noordwijk
 - VV OJC Rosmalen
+- VV SVBO
 - VV Sint Bavo
-- VV Smitshoek
-- VV UNA
-- VVV-Venlo
+- VV Uno Animo
+- VV Winsum
+- Val Yerres Crosne AF
 - Valence FC
 - Vanløse IF
-- Vannes OC
 - Vanspor FK
 - Varde IF
 - Varhaug IL
 - Varzim SC
 - Vatanspor
+- Veensche Boys
 - Vegalta Sendai
 - Vejgaard BK
 - Vejle BK
 - Velarde CF
+- Velense
 - Vendsyssel FF
 - Vendée Fontenay
 - Verdal IL
+- Verton FC
 - Vevey-Sports
+- Veyle Saône
 - VfB 1921 Krieschow
-- VfB Eichstätt
 - VfB Hohenems
+- VfB Krieschow
 - VfR Kleinhüningen
-- VfV Hildesheim
-- Vianense
+- Vic-le-Comte
 - Victoria CF
+- Vidago
 - Vieira SC
-- Vierzon FC
 - Vigerslev Bk
+- Vigor da Mocidade
 - Viktoria Žižkov
+- Vila Cortez
+- Vila Cortês
+- Vila Flor
 - Vila Nova GO
+- Vila Pouca de Aguiar
+- Vila Velha de Ródão
+- Vila de Silgueiros
+- Vilar de Perdizes
+- Vilarinho
 - Vilaverdense FC
+- Villeneuve-d'Ascq Métropole
 - Vindbjart FK
+- Vinhais
 - Viranşehir Belediyespor
-- Virtus Francavilla
-- Virtus Lanciano
-- Vitesse
 - Vitesse (NED)
+- Vitorino dos Piães
 - Vitória Setúbal
+- Vitória do Pico
 - Volda
+- Volkel
 - Volta Redonda RJ
+- Volvic
 - Vorwärts Steyr
+- Vroomshoopse Boys
 - Vysočina Jihlava
 - Våg Fotballklubb
 - Vængir Júpiters
@@ -1746,31 +2179,42 @@
 - Víðir Garður
 - Völkermarkter ST 1868
 - WSC Hertha
-- Wacker Nordhausen
 - Wealdstone FC
 - Weiche Flensburg 08
 - Weston-super-Mare AFC
 - Weymouth FC
-- Whitby Town
+- Wilhelmina '08
+- Winner SF1
+- Winner SF2
+- Winner of Match 37
+- Winner of Match 38
+- Winner of Match 39
+- Winner of Match 40
+- Winner of Match 41
+- Winner of Match 42
 - Woking FC
 - Worksop Town FC
-- Wormatia Worms
 - Worthing FC
 - Wuhan Three Towns
-- Wuppertaler SV
 - Xanthi FC
-- Yate Town
+- Yalova FK 77
 - Yeclano Deportivo
-- Yeni Malatyaspor
-- Yeni Mersin İdmanyurdu
-- Yeovil Town
+- Yeni Çanspor
 - Yeşil Yalova
+- Yeşilyurt Belediyespor
+- Yomraspor
 - Young Boys FD
+- Yozgat Belediyesi Bozokspor
+- Yozgat Bld. Bozokspor
 - Yozgat Bozokspor
+- Yozgatspor 1959 FK
 - Ypsonas FC
+- Ytrac Foot
+- Yunus Emre Belediye
 - Yverdon Sport FC
-- ZFC Meuselwitz
-- Zonguldakspor FK
+- Yvetot
+- Yüksekova Belediyespor
+- ZVV Zaanlandia
 - Zorya Lugansk (UKR)
 - Zug 94
 - Zvijezda 09 Bijeljina
@@ -1778,18 +2222,30 @@
 - Zwaluw VFC
 - Zürich City SC
 - sv Huizen
+- Águia Vimioso
+- Águia de Vimioso
+- Águias Moradal
+- Águias do Moradal
 - Álafoss
 - Álftanes
 - Árborg
 - Árbær
+- Âncora Praia
 - Åsane Fotball
 - Åssiden IF
 - Ægir
-- Çankaya FK
+- Çankayaspor
+- Çankırı Saray 18
+- Çankırıgücü
+- Çarşambaspor
 - Çayelispor
-- Çorluspor
+- Çengelköyspor A.Ş.
+- Écureuils Itancourt-Neuville
+- Élan de Gorges Foot
 - Érdi Városi SE
 - Étoile Maritime
+- Étoile Maritime FC
+- Étoile Naborienne St Avold
 - Étoile de Matoury
 - ÍF Magni
 - ÍF Völsungur
@@ -1797,18 +2253,26 @@
 - ÍR Reykjavík
 - Østre Boldklub
 - Úlfarnir
-- Ümraniyespor
+- Ürgüpspor
 - Ýmir
 - Þróttur Reykjavík
 - Þróttur Vogum
 - Þór Akureyri
 - ČSK Uherský Brod
+- İnegöl Kafkas GK
+- İnegöl Kafkas Gençlikspor
 - İnegöl Kafkasspor
+- İnkılap
+- İnkılap FSK
+- İskenderun Futbol Kulübü
 - İskenderunspor AŞ
 - İstanbulspor AŞ
-- İzmir Çoruhlu FK
-- Şanlıurfaspor
+- İçel İdman Yurdu
+- İçel İdmanyurdu Spor
+- Şile Yıldızspor
+- Şiran Yıldızspor
 - Şırnak Petrolspor
+- Şırnak İdmanyurdu
 - ŠD Apače na Dravskem polju
 - ŠD Bukovci
 - ŠD Cven
@@ -1829,59 +2293,1558 @@
 ## Équipes reconnues dont les matchs à domicile ne vont dans aucun stade de la carte
 
 - Everton FC (Q5794) : 307 matchs
+- Carlisle United (Q19575) : 257 matchs
+- Scunthorpe United (Q19615) : 223 matchs
+- Southend United (Q48951) : 221 matchs
 - Real Zaragoza (Q10308) : 211 matchs
-- SC Freiburg (Q106394) : 191 matchs
-- Brentford FC (Q19571) : 181 matchs
-- AFC Wimbledon (Q48851) : 161 matchs
-- Tottenham Hotspur (Q18741) : 133 matchs
-- Nîmes Olympique (Q730809) : 128 matchs
-- West Ham United (Q18747) : 118 matchs
-- Rapid Wien (Q131215) : 100 matchs
-- Atlético Madrid (Q8701) : 95 matchs
-- York City (Q48954) : 93 matchs
+- Real Betis (Q8723) : 204 matchs
+- SC Freiburg (Q106394) : 200 matchs
+- Yeovil Town (Q19651) : 185 matchs
+- Tottenham Hotspur (Q18741) : 183 matchs
+- Brentford FC (Q19571) : 183 matchs
+- AFC Wimbledon (Q48851) : 173 matchs
+- AC Ajaccio (Q270051) : 165 matchs
+- Hartlepool United (Q19592) : 159 matchs
+- Dagenham & Redbridge (Q48938) : 151 matchs
+- West Ham United (Q18747) : 135 matchs
+- Heracles Almelo (Q11961) : 134 matchs
+- Atlético Madrid (Q8701) : 131 matchs
+- Chamois Niortais (Q626917) : 130 matchs
+- Nîmes Olympique (Q730809) : 129 matchs
+- Antalyaspor (Q43710) : 122 matchs
+- Kayserispor (Q608122) : 117 matchs
+- Rapid Wien (Q131215) : 115 matchs
+- RKC Waalwijk (Q24699) : 113 matchs
+- Sivasspor (Q372599) : 110 matchs
+- Torquay United (Q47965) : 102 matchs
+- York City (Q48954) : 101 matchs
+- Macclesfield Town (Q18521) : 100 matchs
+- Vitesse (Q219233) : 97 matchs
+- Real Betis Balompié (Q6101745) : 95 matchs
+- Boavista (Q219703) : 90 matchs
 - FC Barcelona B (Q10467) : 84 matchs
+- Paços de Ferreira (Q371136) : 83 matchs
+- Harrogate Town (Q2219286) : 83 matchs
+- Aldershot Town (Q48862) : 81 matchs
+- Forest Green Rovers (Q18512) : 81 matchs
+- Fatih Karagümrük (Q1398111) : 79 matchs
 - Cagliari Calcio (Q1900) : 78 matchs
+- FC Emmen (Q1061627) : 71 matchs
+- Hatayspor (Q1110567) : 71 matchs
 - Barnet FC (Q9408) : 69 matchs
+- Virtus Lanciano (Q8648) : 69 matchs
+- Belenenses SAD (Q59212899) : 69 matchs
+- MKE Ankaragücü (Q492826) : 68 matchs
+- Yeni Malatyaspor (Q303121) : 68 matchs
+- Bursaspor (Q203573) : 66 matchs
+- NAC Breda (Q332642) : 61 matchs
+- FC Volendam (Q738060) : 60 matchs
+- VVV-Venlo (Q24689) : 56 matchs
 - FC Lugano (Q633521) : 54 matchs
+- Adana Demirspor (Q352251) : 53 matchs
+- Hereford United (Q18516) : 52 matchs
+- Göztepe (Q1423118) : 52 matchs
+- Dynamo Kyiv (Q179075) : 52 matchs
 - Frosinone Calcio (Q845043) : 51 matchs
 - AEK Athen (Q201584) : 51 matchs
-- Rotherham United (Q48950) : 46 matchs
-- Göztepe (Q1423118) : 46 matchs
-- FC Barcelona (Q7156) : 45 matchs
-- Jahn Regensburg (Q265570) : 36 matchs
-- FC Chambly (Q3076567) : 34 matchs
+- Rotherham United (Q48950) : 48 matchs
+- Akhisar Belediyespor (Q417685) : 45 matchs
+- Denizlispor (Q643107) : 45 matchs
+- FC Barcelona (Q7156) : 43 matchs
+- Jahn Regensburg (Q265570) : 40 matchs
+- FC Chambly (Q3076567) : 40 matchs
+- Shakhtar Donetsk (Q172969) : 40 matchs
+- CSKA Moscow (Q176371) : 40 matchs
+- Qarabağ (Q723476) : 39 matchs
+- Boluspor (Q891679) : 37 matchs
+- Almere City FC (Q653119) : 37 matchs
+- Eskişehirspor (Q748445) : 36 matchs
+- Baník Ostrava (Q329471) : 35 matchs
+- AVS (Q120775987) : 34 matchs
+- Giresunspor (Q1543501) : 32 matchs
+- Everton (Q5794) : 32 matchs
+- Keçiörengücü (Q1536956) : 31 matchs
 - Budapest Honvéd (Q275612) : 30 matchs
+- Ümraniyespor (Q6062228) : 30 matchs
+- Adanaspor (Q352270) : 30 matchs
 - Olympique Lyonnais (Q704) : 28 matchs
+- De Graafschap (Q221927) : 28 matchs
+- Balıkesirspor (Q805909) : 26 matchs
+- Beşiktaş (Q172567) : 26 matchs
+- Bordeaux (Q172476) : 25 matchs
+- Lokomotiv Moscow (Q29115) : 25 matchs
 - Atlético Madrid (ESP) (Q8701) : 23 matchs
+- Kozakken Boys (Q2097336) : 23 matchs
+- Qarabağ FK (AZE) (Q723476) : 21 matchs
+- Real Betis (ESP) (Q6101745) : 21 matchs
+- Bury (Q19573) : 21 matchs
+- Zenit Saint Petersburg (Q29108) : 21 matchs
+- Dnipro Dnipropetrovsk (Q175687) : 20 matchs
+- AC Arles-Avignon (Q222837) : 19 matchs
+- AS Béziers (Q2619514) : 19 matchs
+- Osmanlıspor FK (Q556570) : 19 matchs
+- Türkgücü München (Q53410120) : 19 matchs
+- FC Martigues (Q1132418) : 19 matchs
+- Bodrum FK (Q20472948) : 19 matchs
+- Boreham Wood (Q4094837) : 19 matchs
+- Morecambe (Q48944) : 19 matchs
+- GVVV (Q1487578) : 19 matchs
 - Zenit St. Petersburg (RUS) (Q29108) : 18 matchs
+- Menemen Belediyespor (Q302263) : 18 matchs
+- IJsselmeervogels (Q1956680) : 18 matchs
+- De Treffers (Q2229157) : 18 matchs
+- Athletic Bilbao (Q8687) : 18 matchs
+- Lyon (Q704) : 18 matchs
+- Trabzonspor (Q192641) : 18 matchs
+- SBV Vitesse (Q219233) : 17 matchs
+- Rijnsburgse Boys (Q1926269) : 17 matchs
+- Académica (Q243235) : 17 matchs
+- Leixões (Q623730) : 17 matchs
+- Sutton United (Q2454929) : 16 matchs
+- Barrow (Q18507) : 16 matchs
+- Bergerac Périgord FC (Q2897087) : 16 matchs
+- Torreense (Q1853273) : 16 matchs
+- Varzim (Q1429473) : 16 matchs
+- Caldas (Q2933726) : 16 matchs
 - Dinamo Moskva (Q17497) : 15 matchs
+- Brentford (Q19571) : 15 matchs
+- Zaragoza (Q10308) : 15 matchs
+- Sertanense (Q635326) : 15 matchs
+- Metalist Kharkiv (Q207462) : 15 matchs
 - FC Barcelona (ESP) (Q7156) : 14 matchs
+- Lleida Esportiu (Q1040719) : 14 matchs
+- Desportivo das Aves (Q1023163) : 14 matchs
+- União de Leiria (Q211401) : 14 matchs
+- Trofense (Q1023233) : 14 matchs
+- Vizela (Q1387855) : 14 matchs
+- Akhisarspor (Q417685) : 14 matchs
 - Western Sydney Wanderers (Q999035) : 13 matchs
 - FAR de Rabat (Q1270141) : 13 matchs
+- SV Spakenburg (Q2426009) : 13 matchs
+- Bandırmaspor (Q806415) : 13 matchs
+- Belenenses (Q216510) : 13 matchs
+- Gondomar (Q1256652) : 13 matchs
+- Vitória de Setúbal (Q208585) : 13 matchs
+- HHC Hardenberg (Q1769496) : 13 matchs
+- VVSB (Q1810633) : 13 matchs
 - Sydney FC (Q999035) : 12 matchs
 - Union de Touarga (Q3550032) : 12 matchs
-- FC Lugano (SUI) (Q633521) : 12 matchs
+- Quick Boys (Q2108810) : 12 matchs
+- FC Lisse (Q978325) : 12 matchs
+- Kırklarelispor (Q1797516) : 12 matchs
+- Eastleigh (Q2303493) : 12 matchs
+- Fátima (Q176099) : 12 matchs
+- Praiense (Q7387167) : 12 matchs
+- Feirense (Q671042) : 12 matchs
+- Olhanense (Q621259) : 12 matchs
+- Fafe (Q290860) : 12 matchs
+- Tuzlaspor (Q15060070) : 12 matchs
+- İstanbulspor (Q344328) : 12 matchs
+- Slovan Bratislava (Q192253) : 12 matchs
 - Central Córdoba SdE (Q5060684) : 11 matchs
+- Kidderminster Harriers (Q18518) : 11 matchs
+- Olympique Alès (Q1757655) : 11 matchs
+- Chambéry SF (Q762264) : 11 matchs
+- Achilles Veen (Q2681185) : 11 matchs
+- USV Hercules (Q4489033) : 11 matchs
+- Koninklijke HFC (Q1781676) : 11 matchs
+- L'Hospitalet (Q856225) : 11 matchs
+- Sacavenense (Q10373894) : 11 matchs
+- Oliveira do Hospital (Q3091245) : 11 matchs
+- União da Madeira (Q1762119) : 11 matchs
+- Penafiel (Q1387471) : 11 matchs
+- Loures (Q10291934) : 11 matchs
+- Sanjoanense (Q2868240) : 11 matchs
+- Harkemase Boys (Q2718487) : 11 matchs
+- Almere City (Q653119) : 11 matchs
+- Gençlerbirliği (Q641373) : 11 matchs
+- RKAV Volendam (Q2729734) : 10 matchs
+- VV Noordwijk (Q7907662) : 10 matchs
+- BVV Barendrecht (Q1770402) : 10 matchs
+- Maria da Fonte (Q3493842) : 10 matchs
+- Ankara Demirspor (Q556437) : 10 matchs
+- Etimesgut Belediyespor (Q18411578) : 10 matchs
+- Gateshead (Q18513) : 10 matchs
+- Llagostera (Q2504228) : 10 matchs
+- Oliveirense (Q2061414) : 10 matchs
+- Pêro Pinheiro (Q9779407) : 10 matchs
+- Pedras Rubras (Q5423706) : 10 matchs
+- Limianos (Q290854) : 10 matchs
+- Beira-Mar (Q688300) : 10 matchs
+- Anadia (Q2845081) : 10 matchs
+- Vilafranquense (Q3551877) : 10 matchs
+- DVS '33 (Q13430365) : 10 matchs
+- AFC (Q2588082) : 10 matchs
+- ASWH (Q3613199) : 10 matchs
+- Altınordu (Q447191) : 10 matchs
+- Altay (Q434929) : 10 matchs
+- BATE Borisov (Q191101) : 10 matchs
+- TSC (Q828297) : 10 matchs
+- Lincoln Red Imps (Q3241301) : 10 matchs
+- Anzhi Makhachkala (Q19353) : 10 matchs
+- Maidstone United (Q1764590) : 9 matchs
+- VV Eemdijk (Q2778494) : 9 matchs
+- Fethiyespor (Q1351072) : 9 matchs
+- Kahramanmaraşspor (Q1668605) : 9 matchs
+- FC Halifax Town (Q5214935) : 9 matchs
+- Melilla (Q680336) : 9 matchs
+- Ebro (Q3573032) : 9 matchs
+- Guijuelo (Q2310972) : 9 matchs
+- Navalcarnero (Q840620) : 9 matchs
+- Cagliari (Q1900) : 9 matchs
+- AS Prix-lès-Mézières (Q4654480) : 9 matchs
+- AS Fabrègues (Q55595598) : 9 matchs
+- Le Puy Foot 43 Auvergne (Q3226092) : 9 matchs
+- Merelinense (Q6819023) : 9 matchs
+- Mirandela (Q3493849) : 9 matchs
+- Oriental (Q2749186) : 9 matchs
+- Marinhense (Q289367) : 9 matchs
+- Real (Q3106966) : 9 matchs
+- Farense (Q744353) : 9 matchs
+- Louletano (Q618128) : 9 matchs
+- Amarante (Q2841205) : 9 matchs
+- Cova da Piedade (Q17524289) : 9 matchs
+- Coimbrões (Q10373925) : 9 matchs
+- Moura (Q10332750) : 9 matchs
+- Montalegre (Q18483763) : 9 matchs
+- Leça (Q1822470) : 9 matchs
+- Roda JC (Q24719) : 9 matchs
+- SVV Scheveningen (Q2008976) : 9 matchs
+- HSC '21 (Q1777791) : 9 matchs
+- Solihull Moors (Q2975959) : 8 matchs
+- Dover Athletic (Q2658370) : 8 matchs
+- US Sarre-Union (Q3550508) : 8 matchs
+- VV Katwijk (Q2267313) : 8 matchs
+- Betis (Q8723) : 8 matchs
+- Andorra (Q2253360) : 8 matchs
+- Calahorra (Q1834397) : 8 matchs
+- SPAL (Q13385) : 8 matchs
+- Frosinone (Q845043) : 8 matchs
+- CA Pontarlier (Q2980061) : 8 matchs
+- US Raon-l'Étape (Q1426377) : 8 matchs
+- FC Loon-Plage (Q119519354) : 8 matchs
+- ASM Belfort (Q2868152) : 8 matchs
+- US Granville (Q3550575) : 8 matchs
+- L'Entente SSG (Q265105) : 8 matchs
+- Rabo de Peixe (Q5010128) : 8 matchs
+- Pinhalnovense (Q2980334) : 8 matchs
+- Vila Real (Q3493847) : 8 matchs
+- Canelas 2010 (Q18480063) : 8 matchs
+- Espinho (Q1936034) : 8 matchs
+- OJC Rosmalen (Q597980) : 8 matchs
+- SC Cambuur (Q875120) : 8 matchs
+- Blauw Geel '38 (Q1974241) : 8 matchs
+- RKVV Westlandia (Q1815552) : 8 matchs
+- Elazığspor (Q1127498) : 8 matchs
+- İnegölspor (Q343957) : 8 matchs
+- Sarıyer (Q1933473) : 8 matchs
+- FC Santa Coloma (Q221766) : 8 matchs
+- Maccabi Haifa (Q2129100) : 8 matchs
+- LASK (Q392310) : 8 matchs
+- Rubin Kazan (Q170040) : 8 matchs
+- Krasnodar (Q220854) : 8 matchs
 - Olympique Lyonnais (FRA) (Q704) : 7 matchs
-- BATE Borisov (BLR) (Q191101) : 6 matchs
-- AEK Athen (GRE) (Q201584) : 6 matchs
+- Ebbsfleet United (Q18511) : 7 matchs
+- Alfreton Town (Q18506) : 7 matchs
+- Chelmsford City (Q2305609) : 7 matchs
+- Vannes OC (Q870173) : 7 matchs
+- AS Vitré (Q2689492) : 7 matchs
+- FC Saint-Lô Manche (Q3076534) : 7 matchs
+- HSV Hoek (Q1770651) : 7 matchs
+- EVV (Q2120165) : 7 matchs
+- Vianense (Q3030038) : 7 matchs
+- Ankaraspor (Q556570) : 7 matchs
+- Southport (Q18525) : 7 matchs
+- Tamworth (Q18527) : 7 matchs
+- Guiseley (Q4132020) : 7 matchs
+- Woking (Q18528) : 7 matchs
+- Stourbridge (Q4383877) : 7 matchs
+- Cornellà (Q765016) : 7 matchs
+- Villanovense (Q652255) : 7 matchs
+- Yeclano (Q2602316) : 7 matchs
+- Gazélec Ajaccio (Q627334) : 7 matchs
+- ASF Andrézieux (Q2868132) : 7 matchs
+- Sarreguemines FC (Q298462) : 7 matchs
+- Voltigeurs de Châteaubriant (Q3562988) : 7 matchs
+- Stade Poitevin FC (Q3393891) : 7 matchs
+- Jura Sud Foot (Q944892) : 7 matchs
+- Tondela (Q1023227) : 7 matchs
+- Sintrense (Q3493858) : 7 matchs
+- São João de Ver (Q10373917) : 7 matchs
+- Lourinhanense (Q7579557) : 7 matchs
+- Mortágua (Q17520938) : 7 matchs
+- Chaves (Q543467) : 7 matchs
+- Mafra (Q618990) : 7 matchs
+- Benfica Castelo Branco (Q7579302) : 7 matchs
+- Amora (Q2843873) : 7 matchs
+- Condeixa (Q98348094) : 7 matchs
+- Achilles '29 (Q2426022) : 7 matchs
+- Hoek (Q1770651) : 7 matchs
+- Roda JC Kerkrade (Q24719) : 7 matchs
+- ACV (Q3262828) : 7 matchs
+- VV Staphorst (Q1961978) : 7 matchs
+- Sportlust '46 (Q2619206) : 7 matchs
+- RKSV Groene Ster (Q2178405) : 7 matchs
+- Groene Ster (Q2178405) : 7 matchs
+- Spakenburg (Q2426009) : 7 matchs
+- Tokatspor (Q915883) : 7 matchs
+- Karşıyaka (Q176795) : 7 matchs
+- Sakaryaspor (Q1369461) : 7 matchs
+- Spartak Moscow (Q29112) : 7 matchs
+- F91 Dudelange (Q221752) : 7 matchs
+- Lincoln Red Imps (GIB) (Q3241301) : 6 matchs
+- Maidenhead United (Q1131109) : 6 matchs
+- JS Saint-Pierroise (Q2347256) : 6 matchs
+- FC Bourgoin-Jallieu (Q98704377) : 6 matchs
+- VV Kloetinge (Q2243583) : 6 matchs
+- SteDoCo (Q2566220) : 6 matchs
+- FC Rijnvogels (Q1928457) : 6 matchs
+- RKVV DEM (Q2057034) : 6 matchs
+- FC 's-Gravenzande (Q13632310) : 6 matchs
+- VV Capelle (Q1769491) : 6 matchs
+- VV Gemert (Q1771415) : 6 matchs
+- Ergene Velimeşe (Q31191849) : 6 matchs
+- Silivrispor (Q6053055) : 6 matchs
+- Caudal (Q864963) : 6 matchs
+- Haro (Q3127566) : 6 matchs
+- Toledo (Q856179) : 6 matchs
+- Mensajero (Q3323987) : 6 matchs
+- Laredo (Q2611377) : 6 matchs
+- Formentera (Q20949371) : 6 matchs
+- Barbastro (Q2190593) : 6 matchs
+- Lille (Q19516) : 6 matchs
+- AS Yzeure (Q298518) : 6 matchs
+- AS Beauvais Oise (Q298235) : 6 matchs
+- SO Romorantin (Q1757023) : 6 matchs
+- FC Chamalières (Q71287104) : 6 matchs
+- SC Schiltigheim (Q1554303) : 6 matchs
+- US Saint-Malo (Q948538) : 6 matchs
+- Stade Plabennécois (Q2302522) : 6 matchs
+- ESA Linas-Montlhéry (Q104866334) : 6 matchs
+- GFA Rumilly-Vallières (Q17628438) : 6 matchs
+- Esperança de Lagos (Q5136511) : 6 matchs
+- Angrense (Q7387156) : 6 matchs
+- Sporting da Covilhã (Q1891367) : 6 matchs
+- Camacha (Q82105) : 6 matchs
+- Pedras Salgadas (Q17505255) : 6 matchs
+- Bragança (Q3118231) : 6 matchs
+- Felgueiras 1932 (Q17505449) : 6 matchs
+- Oleiros (Q56351620) : 6 matchs
+- Valadares Gaia (Q18469955) : 6 matchs
+- Águeda (Q3422531) : 6 matchs
+- Lusitano Vildemoinhos (Q10321025) : 6 matchs
+- Fontinhas (Q108195431) : 6 matchs
+- Felgueiras (Q17505449) : 6 matchs
+- JOS Watergraafsmeer (Q2021247) : 6 matchs
+- VV DOVO (Q653600) : 6 matchs
+- ODIN '59 (Q4513664) : 6 matchs
+- Karabükspor (Q301332) : 6 matchs
+- Nazilli Belediyespor (Q1351045) : 6 matchs
+- Bucaspor (Q630348) : 6 matchs
+- Galatasaray (Q495299) : 6 matchs
+- Esenler Erokspor (Q31192116) : 6 matchs
+- Manisa FK (Q18411460) : 6 matchs
+- Debrecen (Q205732) : 6 matchs
+- Videoton (Q326811) : 6 matchs
+- Helsingborgs IF (Q207503) : 6 matchs
+- AaB (Q11492669) : 6 matchs
+- Vorskla Poltava (Q274762) : 6 matchs
+- Rijeka (Q318969) : 6 matchs
+- Austria Wien (Q131209) : 6 matchs
+- Maccabi Tel Aviv (Q223728) : 6 matchs
+- Dinamo Minsk (BLR) (Q211477) : 5 matchs
+- Qarabağ Ağdam FK (AZE) (Q723476) : 5 matchs
+- AFC Fylde (Q18280) : 5 matchs
+- Curzon Ashton (Q18313) : 5 matchs
+- FV Illertissen (Q479321) : 5 matchs
+- Atlético Mancha Real (Q4816985) : 5 matchs
+- Ceuta 6 de Junio (Q113987628) : 5 matchs
+- US Montagnarde (Q2471679) : 5 matchs
+- UF Mâconnais (Q3547180) : 5 matchs
+- Rohda Raalte (Q2228733) : 5 matchs
+- VV GOES (Q2457135) : 5 matchs
+- SC Genemuiden (Q1964582) : 5 matchs
+- Amsterdamsche FC (Q2588082) : 5 matchs
+- Académica de Coimbra (Q243235) : 5 matchs
+- Somaspor (Q65219895) : 5 matchs
+- Braintree Town (Q18508) : 5 matchs
+- Noja (Q2537650) : 5 matchs
+- Linense (Q985272) : 5 matchs
+- Antequera (Q2852713) : 5 matchs
+- Fuenlabrada (Q108708) : 5 matchs
+- Coria (Q5010073) : 5 matchs
+- Llanera (Q24347593) : 5 matchs
+- Arenteiro (Q5010040) : 5 matchs
+- Utebo (Q3572364) : 5 matchs
+- Arosa (Q698403) : 5 matchs
+- FeralpiSalò (Q31821) : 5 matchs
+- Moulins (Q298362) : 5 matchs
+- Arras FA (Q699286) : 5 matchs
+- Genêts Anglet (Q3232975) : 5 matchs
+- Iris Club de Croix (Q21027358) : 5 matchs
+- FC Mulhouse (Q640726) : 5 matchs
+- ES Viry-Châtillon (Q2016236) : 5 matchs
+- GSI Pontivy (Q3095380) : 5 matchs
+- US Feurs (Q7875880) : 5 matchs
+- Évreux FC 27 (Q3592915) : 5 matchs
+- US Colomiers Football (Q3550486) : 5 matchs
+- Canet Roussillon FC (Q674263) : 5 matchs
+- FCO Strasbourg Koenigshoffen 06 (Q109973982) : 5 matchs
+- Tirsense (Q2955908) : 5 matchs
+- Operário (Q2980351) : 5 matchs
+- Freamunde (Q1031307) : 5 matchs
+- Vilaverdense (Q7930110) : 5 matchs
+- Pampilhosa (Q1387443) : 5 matchs
+- Benfica (Q131499) : 5 matchs
+- AD Oliveirense (Q17507120) : 5 matchs
+- Paredes (Q3551889) : 5 matchs
+- Oriental Dragon (Q98383485) : 5 matchs
+- Serpa (Q10286716) : 5 matchs
+- Länk Vilaverdense (Q7930110) : 5 matchs
+- JVC Cuijk (Q1771190) : 5 matchs
+- FC Den Bosch (Q875169) : 5 matchs
+- OFC Oostzaan (Q2861236) : 5 matchs
+- Eindhoven (Q876699) : 5 matchs
+- Den Bosch (Q875169) : 5 matchs
+- Kardemir Karabükspor (Q301332) : 5 matchs
+- Şanlıurfaspor (Q388487) : 5 matchs
+- Bodrumspor (Q20472948) : 5 matchs
+- Menemenspor (Q302263) : 5 matchs
+- Pazarspor (Q472707) : 5 matchs
+- AIK (Q221602) : 5 matchs
+- Neftçi (Q218074) : 5 matchs
+- Vaslui (Q453925) : 5 matchs
+- Ironi Kiryat Shmona (Q907321) : 5 matchs
+- Ventspils (Q18831) : 5 matchs
+- Astra Giurgiu (Q750322) : 5 matchs
+- Raków Częstochowa (Q287236) : 5 matchs
+- Sabah (Q43082535) : 5 matchs
+- Dynamo Moscow (Q17497) : 5 matchs
+- FC 08 Villingen (Q566653) : 4 matchs
+- FC Oberneuland (Q782387) : 4 matchs
+- SK Sturm Graz (AUT) (Q124007617) : 4 matchs
+- FC Lugano (SUI) (Q633521) : 4 matchs
+- FK RFS (LVA) (Q995093) : 4 matchs
 - Gateshead FC (Q3099258) : 4 matchs
+- Hayes & Yeading United (Q1591915) : 4 matchs
+- Havant & Waterlooville (Q2028870) : 4 matchs
+- Brackley Town (Q1953914) : 4 matchs
+- Bremer SV (Q479276) : 4 matchs
+- TuS Koblenz (Q155452) : 4 matchs
+- Bahlinger SC (Q176850) : 4 matchs
+- Ciudad de Lucena (Q30917109) : 4 matchs
+- Don Benito (Q5010076) : 4 matchs
+- FC Espaly (Q118566433) : 4 matchs
+- Olympique de Valence (Q15848270) : 4 matchs
+- Juliana '31 (Q2166890) : 4 matchs
+- FC Eindhoven (Q876699) : 4 matchs
+- Moncarapachense (Q56351615) : 4 matchs
+- Atlético CP (Q757422) : 4 matchs
+- O Elvas (Q3347784) : 4 matchs
+- Sporting CP (Q75729) : 4 matchs
+- Muğlaspor (Q989553) : 4 matchs
+- Büyükçekmece Tepecikspor (Q1347927) : 4 matchs
+- Uşakspor (Q734769) : 4 matchs
+- Karacabey Belediyespor (Q5000554) : 4 matchs
+- Pendikspor (Q1347349) : 4 matchs
+- Edirnespor (Q5338338) : 4 matchs
+- 24 Erzincanspor (Q1356248) : 4 matchs
+- Altrincham (Q18660) : 4 matchs
+- Hereford (Q18711379) : 4 matchs
+- Chorley (Q18287) : 4 matchs
+- Astoria Walldorf (Q325270) : 4 matchs
+- Manacor (Q2638194) : 4 matchs
+- San Roque Lepe (Q1023220) : 4 matchs
+- Prat (Q2701803) : 4 matchs
+- Constància (Q269156) : 4 matchs
+- Atlético Sanluqueño (Q1956993) : 4 matchs
+- San Fernando (Q847077) : 4 matchs
+- Arandina (Q2629403) : 4 matchs
+- Barcelona (Q7156) : 4 matchs
+- Peña Sport (Q537097) : 4 matchs
+- Badalona (Q856280) : 4 matchs
+- Langreo (Q1190065) : 4 matchs
+- Mutilvera (Q7864287) : 4 matchs
+- Las Rozas (Q582370) : 4 matchs
+- Mollerussa (Q771725) : 4 matchs
+- Andratx (Q5010391) : 4 matchs
+- FC Saint-Louis Neuweg (Q2649744) : 4 matchs
+- SO Cholet (Q3496208) : 4 matchs
+- Chambly (Q3076567) : 4 matchs
+- Saint-Malo (Q948538) : 4 matchs
+- Granville (Q3550575) : 4 matchs
+- Sarreguemines (Q298462) : 4 matchs
+- Mantes (Q3076604) : 4 matchs
+- CMS Oissel (Q2980226) : 4 matchs
+- Avoine OCC (Q7866396) : 4 matchs
+- Blagnac FC (Q2905680) : 4 matchs
+- Balma SC (Q2881448) : 4 matchs
+- Chaumont FC (Q1142217) : 4 matchs
+- CSO Amnéville (Q1024402) : 4 matchs
+- Montauban FCTG (Q3322453) : 4 matchs
+- AC Cambrai (Q2869085) : 4 matchs
+- ASC Biesheim (Q2868123) : 4 matchs
+- ESM Gonfreville (Q5324184) : 4 matchs
+- RC Grasse (Q3416270) : 4 matchs
+- FC Guichen (Q109507595) : 4 matchs
+- CS Sedan Ardennes (Q608988) : 4 matchs
+- AS Panazol (Q109975480) : 4 matchs
+- Vénissieux FC (Q2819509) : 4 matchs
+- Trélissac-Antonne Périgord FC (Q929352) : 4 matchs
+- Lusitânia (Q953331) : 4 matchs
+- Joane (Q5513107) : 4 matchs
+- Santa Maria (Q4846207) : 4 matchs
+- Alcanenense (Q9636730) : 4 matchs
+- Fabril Barreiro (Q808788) : 4 matchs
+- Ribeirão (Q3084434) : 4 matchs
+- Cinfães (Q17507162) : 4 matchs
+- 1º de Dezembro (Q1323096) : 4 matchs
+- Atlético dos Arcos (Q8459483) : 4 matchs
+- Estarreja (Q9780295) : 4 matchs
+- Sporting Ideal (Q10373914) : 4 matchs
+- Benfica e Castelo Branco (Q7579302) : 4 matchs
+- Lusitano de Évora (Q3267802) : 4 matchs
+- Mineiro Aljustrelense (Q7387164) : 4 matchs
+- Idanhense (Q106543363) : 4 matchs
+- Cesarense (Q1386979) : 4 matchs
+- Lusitano Évora (Q3267802) : 4 matchs
+- Berço (Q98349026) : 4 matchs
+- Ferreiras (Q10286713) : 4 matchs
+- Genemuiden (Q1964582) : 4 matchs
+- Katwijk (Q2267313) : 4 matchs
+- vv Capelle (Q1769491) : 4 matchs
+- ASV De Dijk (Q2458465) : 4 matchs
+- MVV Maastricht (Q876568) : 4 matchs
+- SV Urk (Q2197250) : 4 matchs
+- VV UNA (Q280128) : 4 matchs
+- Helmond Sport (Q636315) : 4 matchs
+- VV SJC (Q2413529) : 4 matchs
+- Ajax (Q81888) : 4 matchs
+- SV TEC (Q2485796) : 4 matchs
+- Staphorst (Q1961978) : 4 matchs
+- Cambuur (Q875120) : 4 matchs
+- Rijnvogels (Q1928457) : 4 matchs
+- TOGB (Q2407507) : 4 matchs
+- Gaziantepspor (Q285722) : 4 matchs
+- Ankaragücü (Q492826) : 4 matchs
+- 1461 Trabzon (Q189847) : 4 matchs
+- Turgutluspor (Q1351037) : 4 matchs
+- Bergama Belediyespor (Q819322) : 4 matchs
+- Manisaspor (Q128148) : 4 matchs
+- Belediye Kütahyaspor (Q12810528) : 4 matchs
+- Çatalcaspor (Q18080337) : 4 matchs
+- Kastamonuspor 1966 (Q61076861) : 4 matchs
+- Serik Belediyespor (Q61073910) : 4 matchs
+- Karabük İdman Yurdu (Q118928756) : 4 matchs
+- Orduspor 1967 (Q178180) : 4 matchs
+- Litex Lovech (Q270420) : 4 matchs
+- Gent (Q18232) : 4 matchs
+- Rostov (Q182930) : 4 matchs
+- Valletta (Q331589) : 4 matchs
+- Esbjerg (Q389879) : 4 matchs
+- Osmanlıspor (Q556570) : 4 matchs
+- Östersunds FK (Q306797) : 4 matchs
+- Zorya Luhansk (Q754307) : 4 matchs
+- Lausanne-Sport (Q309456) : 4 matchs
 - Lille OSC (FRA) (Q19516) : 3 matchs
 - Trabzonspor (TUR) (Q192641) : 3 matchs
 - Spartak Moskva (RUS) (Q29112) : 3 matchs
+- Austria Wien (AUT) (Q131209) : 3 matchs
 - FK Rostov (RUS) (Q182930) : 3 matchs
-- Tottenham Hotspur (ENG) (Q18741) : 3 matchs
+- Wormatia Worms (Q819419) : 3 matchs
+- SV Drochtersen/Assel (Q1425370) : 3 matchs
+- Rot-Weiß Koblenz (Q107406697) : 3 matchs
+- LASK (AUT) (Q392310) : 3 matchs
+- Wolfsberger AC (AUT) (Q694484) : 3 matchs
+- Raków Częstochowa (POL) (Q287236) : 3 matchs
+- BK Häcken (SWE) (Q639723) : 3 matchs
+- FCSB (ROU) (Q179658) : 3 matchs
+- Maccabi Tel Aviv (ISR) (Q223728) : 3 matchs
 - Chorley FC (Q4923236) : 3 matchs
+- FK Pirmasens (Q700053) : 3 matchs
+- ZFC Meuselwitz (Q136089) : 3 matchs
+- Huracán Melilla (Q113859276) : 3 matchs
+- Quintanar del Rey (Q5010126) : 3 matchs
+- Juventud Torremolinos (Q24185083) : 3 matchs
+- Melilla CD (Q104878310) : 3 matchs
+- RCO Agde (Q3416260) : 3 matchs
+- JA Drancy (Q3176205) : 3 matchs
+- FC Gueugnon (Q508322) : 3 matchs
+- RC Calais (Q119666327) : 3 matchs
+- HVV Hollandia (Q2605219) : 3 matchs
+- MVV (Q876568) : 3 matchs
+- Olímpico Montijo (Q9781481) : 3 matchs
+- Os Marialvas (Q108887878) : 3 matchs
+- Sporting Covilhã (Q1891367) : 3 matchs
+- Kuşadasıspor (Q6053876) : 3 matchs
+- Yeni Mersin İdmanyurdu (Q97210255) : 3 matchs
+- Çorluspor (Q6090437) : 3 matchs
+- Menemen FK (Q302263) : 3 matchs
+- Bucaspor 1928 (Q18145129) : 3 matchs
+- Darlington (Q909189) : 3 matchs
+- Brighton & Hove Albion (Q19453) : 3 matchs
+- Dartford (Q18510) : 3 matchs
+- Barnet (Q9408) : 3 matchs
+- Blyth Spartans (Q18284) : 3 matchs
+- Salisbury City (Q2118564) : 3 matchs
+- Slough Town (Q2306118) : 3 matchs
+- Weston-super-Mare (Q2343389) : 3 matchs
+- Gainsborough Trinity (Q1491327) : 3 matchs
+- Whitehawk (Q6417617) : 3 matchs
+- Wealdstone (Q9437) : 3 matchs
+- Marine (Q18297) : 3 matchs
+- Buxton (Q18286) : 3 matchs
+- Macclesfield (Q106945813) : 3 matchs
+- SV Wilhelmshaven (Q1501893) : 3 matchs
+- Victoria Hamburg (Q477694) : 3 matchs
+- Poli Ejido (Q518166) : 3 matchs
+- Lucena (Q947226) : 3 matchs
+- Laudio (Q513225) : 3 matchs
+- Ejea (Q3571464) : 3 matchs
+- Huracán Valencia (Q1124892) : 3 matchs
+- Olímpic (Q2629592) : 3 matchs
+- Socuéllamos (Q7864294) : 3 matchs
+- Leioa (Q754699) : 3 matchs
+- Lealtad (Q2206737) : 3 matchs
+- Escobedo (Q943938) : 3 matchs
+- Unionistas (Q20278773) : 3 matchs
+- Anaitasuna (Q8347047) : 3 matchs
+- San Juan (Q3756304) : 3 matchs
+- La Nucía (Q4889929) : 3 matchs
+- Bergantiños (Q3325336) : 3 matchs
+- Cristo Atlético (Q5010071) : 3 matchs
+- Manresa (Q2696022) : 3 matchs
+- Valle de Egüés (Q5010072) : 3 matchs
+- Chiclana (Q5096383) : 3 matchs
+- Estepona (Q104869558) : 3 matchs
+- Cieza (Q5010063) : 3 matchs
+- Matera (Q1082290) : 3 matchs
+- Renate (Q289668) : 3 matchs
+- Ajaccio (Q270051) : 3 matchs
+- Jura Sud Lavans (Q944892) : 3 matchs
+- AF Bobigny (Q60745975) : 3 matchs
+- US Forbach (Q442657) : 3 matchs
+- Muret (Q2843254) : 3 matchs
+- Limoges (Q1387308) : 3 matchs
+- FC Libourne (Q1387311) : 3 matchs
+- Épernay (Q3416282) : 3 matchs
+- AS Excelsior (Q2819504) : 3 matchs
+- Raon-l'Étape (Q1426377) : 3 matchs
+- Trélissac (Q929352) : 3 matchs
+- Chantilly (Q3550541) : 3 matchs
+- Club Franciscain (Q1773558) : 3 matchs
+- AFC Compiègne (Q2867249) : 3 matchs
+- Limoges FC (Q1387308) : 3 matchs
+- Pau FC (Q288419) : 3 matchs
+- US Alençon (Q3550522) : 3 matchs
+- Niort (Q626917) : 3 matchs
+- Nîmes (Q730809) : 3 matchs
+- SC Hazebrouck (Q3494125) : 3 matchs
+- Golden Lion FC (Q21070782) : 3 matchs
+- Étoile Fréjus Saint-Raphaël (Q290481) : 3 matchs
+- AF Lozère (Q6424323) : 3 matchs
+- Vendée Fontenay Foot (Q3555456) : 3 matchs
+- SO Châtellerault (Q2165406) : 3 matchs
+- Wasquehal Football (Q2529430) : 3 matchs
+- FC Montceau Bourgogne (Q1387379) : 3 matchs
+- Montluçon Football (Q2401577) : 3 matchs
+- FC Sète 34 (Q940001) : 3 matchs
+- Olympique Saint-Quentin (Q3351700) : 3 matchs
+- US Tourcoing FC (Q455221) : 3 matchs
+- FC Cournon-d'Auvergne (Q3076574) : 3 matchs
+- Sablé FC (Q3460632) : 3 matchs
+- Andrézieux-Bouthéon FC (Q2868132) : 3 matchs
+- Louhans-Cuiseaux FC (Q747693) : 3 matchs
+- JS Chemin Bas d'Avignon (Q109974227) : 3 matchs
+- Vierzon FC (Q3558032) : 3 matchs
+- US Chauvigny (Q109507714) : 3 matchs
+- US Pays de Cassel (Q116372057) : 3 matchs
+- EF Reims Sainte-Anne (Q7310187) : 3 matchs
+- La Tamponnaise (Q109311677) : 3 matchs
+- CS Moulien (Q2932043) : 3 matchs
+- Juventude de Évora (Q1714697) : 3 matchs
+- Sporting de Espinho (Q1936034) : 3 matchs
+- Aljustrelense (Q7387164) : 3 matchs
+- Barreirense (Q1386912) : 3 matchs
+- Vila Meã (Q2869504) : 3 matchs
+- Sourense (Q10291750) : 3 matchs
+- Gafetense (Q106468272) : 3 matchs
+- Portimonense (Q621120) : 3 matchs
+- Gafanha (Q10291758) : 3 matchs
+- Naval 1º de Maio (Q846008) : 3 matchs
+- Porto (Q128446) : 3 matchs
+- Alcains (Q56316667) : 3 matchs
+- Santa Iria (Q9782693) : 3 matchs
+- Sp. Ideal (Q10373914) : 3 matchs
+- Silves (Q10371543) : 3 matchs
+- Sp. Espinho (Q1936034) : 3 matchs
+- Pevidém (Q108581200) : 3 matchs
+- Câmara de Lobos (Q18484063) : 3 matchs
+- União de Santarém (Q3551888) : 3 matchs
+- Real SC (Q3106966) : 3 matchs
+- Machico (Q2868243) : 3 matchs
+- Pombal (Q3494103) : 3 matchs
+- Scheveningen (Q2008976) : 3 matchs
+- Capelle (Q1769491) : 3 matchs
+- Noordwijk (Q7907662) : 3 matchs
+- Flevo Boys (Q2403769) : 3 matchs
+- ONS Boso Sneek (Q670162) : 3 matchs
+- DOVO (Q653600) : 3 matchs
+- FC Lienden (Q1843430) : 3 matchs
+- HBS (Q2713355) : 3 matchs
+- FC Dordrecht (Q1045811) : 3 matchs
+- TEC (Q2485796) : 3 matchs
+- CSV Apeldoorn (Q2140396) : 3 matchs
+- VVOG (Q2189028) : 3 matchs
+- Oss '20 (Q2197680) : 3 matchs
+- TOP Oss (Q1149034) : 3 matchs
+- VV Hoogeveen (Q2554482) : 3 matchs
+- OSS '20 (Q2197680) : 3 matchs
+- HV & CV Quick (Q519999) : 3 matchs
+- Samsunspor (Q430107) : 3 matchs
+- Gaziantep B.B. (Q824850) : 3 matchs
+- Mersin İdmanyurdu (Q929360) : 3 matchs
+- Cizrespor (Q2631783) : 3 matchs
+- Sivas Belediyespor (Q6036237) : 3 matchs
+- Batman Petrolspor (Q4869413) : 3 matchs
+- Hekimoğlu Trabzon (Q15920956) : 3 matchs
+- Ağrı 1970 Spor (Q65219516) : 3 matchs
+- Ankara Keçiörengücü (Q1536956) : 3 matchs
+- Afjet Afyonspor (Q21523894) : 3 matchs
+- Zonguldak Kömürspor (Q219935) : 3 matchs
+- 1922 Konyaspor (Q483741) : 3 matchs
+- Uşak Spor (Q734769) : 3 matchs
+- Gölcükspor (Q1559309) : 3 matchs
+- Menemen (Q302263) : 3 matchs
+- Manisa (Q18411460) : 3 matchs
+- Düzcespor (Q2856376) : 3 matchs
+- Karacabey Belediye Spor (Q5000554) : 3 matchs
+- Bodrum (Q20472948) : 3 matchs
+- Bayburt Özel İdarespor (Q18018663) : 3 matchs
+- Ağrı 1970 (Q65219516) : 3 matchs
+- Aliağa (Q996748) : 3 matchs
+- Iğdır (Q108368442) : 3 matchs
+- İskenderunspor (Q5103711) : 3 matchs
+- Levadia Tallinn (Q210849) : 3 matchs
+- Drita (Q1718607) : 3 matchs
+- Hibernians (Q936187) : 3 matchs
+- FCSB (Q179658) : 3 matchs
+- Steaua București (Q179658) : 3 matchs
+- Kuban Krasnodar (Q29103) : 3 matchs
+- Lokeren (Q221940) : 3 matchs
+- Lugano (Q633521) : 3 matchs
+- Mjällby AIF (Q749138) : 3 matchs
 - RB Salzburg (Q994811) : 2 matchs
+- TSV Steinbach Haiger (Q16743331) : 2 matchs
+- Germania Halberstadt (Q639419) : 2 matchs
+- Hamrun Spartans (MLT) (Q343030) : 2 matchs
+- UE Santa Coloma (AND) (Q647795) : 2 matchs
+- Metropolitan Police (Q6400810) : 2 matchs
+- Hampton & Richmond Borough (Q2307965) : 2 matchs
+- Tonbridge Angels (Q2564389) : 2 matchs
+- St. Albans City (Q2585894) : 2 matchs
+- Derby County (Q19470) : 2 matchs
+- Ramsgate (Q2380586) : 2 matchs
+- Hednesford Town (Q18293) : 2 matchs
+- Eintracht Norderstedt (Q831602) : 2 matchs
+- BFC Dynamo (Q159930) : 2 matchs
+- TSG Neustrelitz (Q176168) : 2 matchs
+- SV Oberachern (Q15126760) : 2 matchs
+- Blau-Weiß Lohne (Q882316) : 2 matchs
+- C'Chartres Football (Q3076568) : 2 matchs
+- USC Corte (Q2644719) : 2 matchs
+- FC Vesoul (Q767603) : 2 matchs
+- ES Grau-du-Roi (Q106829403) : 2 matchs
+- FCM Aubervilliers (Q2073381) : 2 matchs
+- Jura Sud (Q944892) : 2 matchs
+- FC Marmande 47 (Q3076521) : 2 matchs
+- Le Puy Foot 43 (Q3226092) : 2 matchs
+- TEC VV (Q2485796) : 2 matchs
+- SV Poortugaal (Q55065601) : 2 matchs
+- USV Elinkwijk (Q3213032) : 2 matchs
+- SV Meerssen (Q2549785) : 2 matchs
+- Arronches e Benfica (Q115476702) : 2 matchs
+- Zonguldakspor FK (Q219935) : 2 matchs
+- Adıyaman FK (Q61073889) : 2 matchs
+- Artvin Hopaspor (Q2099899) : 2 matchs
+- Beykoz Anadoluspor (Q15060070) : 2 matchs
+- Kırıkkale FK (Q25476576) : 2 matchs
+- 52 Orduspor (Q113349346) : 2 matchs
+- 1461 Trabzon FK (Q15920956) : 2 matchs
+- Anadolu Üniversitesi (Q483758) : 2 matchs
+- Kastamonuspor (Q264095) : 2 matchs
+- FC United of Manchester (Q18274) : 2 matchs
+- AFC Totton (Q4390395) : 2 matchs
+- Bishop's Stortford (Q2662902) : 2 matchs
+- Welling United (Q955872) : 2 matchs
+- Chester (Q2041933) : 2 matchs
+- Maldon & Tiptree (Q5212954) : 2 matchs
+- King's Lynn Town (Q18477) : 2 matchs
+- South Shields (Q17021739) : 2 matchs
+- Scarborough Athletic (Q7430259) : 2 matchs
+- Salisbury (Q20712693) : 2 matchs
+- Plymouth Parkway (Q6418023) : 2 matchs
+- Berliner AK 07 (Q692704) : 2 matchs
+- Rot-Weiss Essen (Q155218) : 2 matchs
+- TSV Havelse (Q537301) : 2 matchs
+- SSV Reutlingen (Q819367) : 2 matchs
+- Weiche Flensburg (Q831867) : 2 matchs
+- FV Engers (Q566242) : 2 matchs
+- Ontinyent (Q687297) : 2 matchs
+- UCAM Murcia (Q32444) : 2 matchs
+- Tropezón (Q2518580) : 2 matchs
+- Écija (Q273417) : 2 matchs
+- Varea (Q9197384) : 2 matchs
+- Boiro (Q5010047) : 2 matchs
+- Tolosa (Q846966) : 2 matchs
+- Becerril (Q5010042) : 2 matchs
+- El Álamo (Q5010075) : 2 matchs
+- Tamaraceite (Q21789902) : 2 matchs
+- Cardassar (Q104214023) : 2 matchs
+- Marchamalo (Q5010100) : 2 matchs
+- Buñol (Q102276485) : 2 matchs
+- Alcorcón (Q10383) : 2 matchs
+- Utrillas (Q13048787) : 2 matchs
+- San Agustín del Guadalix (Q113988022) : 2 matchs
+- Alzira (Q1091462) : 2 matchs
+- Velarde (Q2460401) : 2 matchs
+- Autol (Q61862298) : 2 matchs
+- Barbadás (Q7864272) : 2 matchs
+- Cazalegas (Q114838992) : 2 matchs
+- Beasain (Q913083) : 2 matchs
+- Diocesano (Q113995678) : 2 matchs
+- Alfaro (Q2979851) : 2 matchs
+- Arnedo (Q4888027) : 2 matchs
+- Mijas-Las Lagunas (Q122853325) : 2 matchs
+- Turégano (Q115820010) : 2 matchs
+- Rubí (Q9091691) : 2 matchs
+- Quintanar (Q5010125) : 2 matchs
+- Badalona Futur (Q2504228) : 2 matchs
+- Azuaga (Q48781722) : 2 matchs
+- Covadonga (Q2626289) : 2 matchs
+- Atzeneta (Q97738126) : 2 matchs
+- Astur (Q2292703) : 2 matchs
+- Baztán (Q20016782) : 2 matchs
+- San Pedro (Q21039376) : 2 matchs
+- Villamuriel (Q24935779) : 2 matchs
+- Vic (Q4888003) : 2 matchs
+- Cuarte (Q604383) : 2 matchs
+- Manises (Q126960008) : 2 matchs
+- Puerto de Vega (Q136499425) : 2 matchs
+- Atlètic Sant Just (Q135246169) : 2 matchs
+- Sant Jordi (Q136437271) : 2 matchs
+- Negreira (Q2265856) : 2 matchs
+- Atlético Palma del Río (Q136499415) : 2 matchs
+- Maracena (Q9091734) : 2 matchs
+- Yuncos (Q135185237) : 2 matchs
+- Lebrijana (Q55642449) : 2 matchs
+- Ribadesella (Q604462) : 2 matchs
+- Pinatar (Q140795844) : 2 matchs
+- Auriense (Q141440723) : 2 matchs
+- Sporting Hortaleza (Q140379170) : 2 matchs
+- Sporting de Alcázar (Q140468048) : 2 matchs
+- Portogruaro (Q913041) : 2 matchs
+- L'Aquila (Q1570559) : 2 matchs
+- Viterbese (Q655036) : 2 matchs
+- Sète (Q940001) : 2 matchs
+- Monticello (Q3063004) : 2 matchs
+- Vendée Luçon Football (Q3555461) : 2 matchs
+- US Laon (Q3550579) : 2 matchs
+- GS Consolat (Q3117572) : 2 matchs
+- Mulhouse (Q640726) : 2 matchs
+- Montélimar (Q3550327) : 2 matchs
+- Besançon RC (Q1515369) : 2 matchs
+- Hazebrouck (Q3494125) : 2 matchs
+- Sannois Saint-Gratien (Q265105) : 2 matchs
+- Sedan (Q608988) : 2 matchs
+- Wasquehal (Q2529430) : 2 matchs
+- Sarre-Union (Q3550508) : 2 matchs
+- ASC Le Geldar (Q2819409) : 2 matchs
+- Besançon FC (Q28406265) : 2 matchs
+- TVEC Les Sables-d'Olonne (Q3512540) : 2 matchs
+- AS Étaples (Q105821050) : 2 matchs
+- CA Bastia (Q670795) : 2 matchs
+- Club Colonial (Q2979839) : 2 matchs
+- AF Virois (Q2867678) : 2 matchs
+- ASPTT Caen (Q2868116) : 2 matchs
+- FC Chartres (Q65089234) : 2 matchs
+- US Salinières Aigues Mortes (Q106866557) : 2 matchs
+- CS Avion (Q2979982) : 2 matchs
+- US Gravelines (Q3550017) : 2 matchs
+- Marignane Gignac FC (Q3550555) : 2 matchs
+- ASPV Strasbourg (Q584658) : 2 matchs
+- US Nœux-les-Mines (Q1408655) : 2 matchs
+- Trélissac FC (Q929352) : 2 matchs
+- EF Reims Ste Anne Châtillons (Q7310187) : 2 matchs
+- Athlético Marseille (Q3117572) : 2 matchs
+- US Sinnamary (Q3296484) : 2 matchs
+- Pau (Q288419) : 2 matchs
+- Racing Besançon (Q1515369) : 2 matchs
+- EF Reims Sainte-Anne Châtillons (Q7310187) : 2 matchs
+- AS Illzach Modenheim (Q2819500) : 2 matchs
+- ES Cannet Rocheville (Q107301197) : 2 matchs
+- J3S Amilly (Q6107575) : 2 matchs
+- GC Lucciana (Q109507628) : 2 matchs
+- SA Thiers (Q3494171) : 2 matchs
+- Velay FC (Q109507754) : 2 matchs
+- AS Samaritaine (Q7408832) : 2 matchs
+- SU Dives-Cabourg (Q3493961) : 2 matchs
+- US Torcy (Q105677306) : 2 matchs
+- FC Bassin d'Arcachon (Q3076667) : 2 matchs
+- Entente SSG (Q265105) : 2 matchs
+- US Revel (Q109507735) : 2 matchs
+- FC 93 (Q60745975) : 2 matchs
+- Le Touquet AC (Q3227714) : 2 matchs
+- Dives-Cabourg (Q3493961) : 2 matchs
+- Saint-Pauloise FC (Q3463127) : 2 matchs
+- IC Croix (Q21027358) : 2 matchs
+- Lannion FC (Q6487261) : 2 matchs
+- USM Endoume Catalans (Q3550503) : 2 matchs
+- Naval (Q846008) : 2 matchs
+- Alcochetense (Q10291731) : 2 matchs
+- Sousense (Q7864298) : 2 matchs
+- União de Montemor (Q10291950) : 2 matchs
+- Melgacense (Q7389384) : 2 matchs
+- Vasco da Gama (Q64029193) : 2 matchs
+- Avanca (Q4647020) : 2 matchs
+- Castrense (Q10286698) : 2 matchs
+- Lagoa (Q5512000) : 2 matchs
+- Aliados de Lordelo (Q4725548) : 2 matchs
+- Atlético de Reguengos (Q757464) : 2 matchs
+- Penalva do Castelo (Q108541735) : 2 matchs
+- Tourizense (Q1343596) : 2 matchs
+- Atlético (Q757422) : 2 matchs
+- Recreio de Águeda (Q3422531) : 2 matchs
+- Almancilense (Q10372793) : 2 matchs
+- Amares (Q5424814) : 2 matchs
+- Ginásio de Alcobaça (Q1164584) : 2 matchs
+- Atlético da Malveira (Q16495104) : 2 matchs
+- Beneditense (Q2868230) : 2 matchs
+- Armacenenses (Q5136512) : 2 matchs
+- Vit. Sernache (Q10291756) : 2 matchs
+- Portalegrense (Q141831048) : 2 matchs
+- Caçadores das Taipas (Q18471280) : 2 matchs
+- Vasco da Gama Vidigueira (Q11680774) : 2 matchs
+- Vale Formoso (Q60775725) : 2 matchs
+- Valenciano (Q10373884) : 2 matchs
+- Eléctrico (Q5368649) : 2 matchs
+- Juventude Évora (Q1714697) : 2 matchs
+- Portomosense (Q2868237) : 2 matchs
+- Cerveira (Q5010058) : 2 matchs
+- Braga (Q75684) : 2 matchs
+- Castro Daire (Q98348779) : 2 matchs
+- Imortal (Q3030204) : 2 matchs
+- Alpendorada (Q1133498) : 2 matchs
+- Serra (Q3551880) : 2 matchs
+- Arronches (Q115476702) : 2 matchs
+- De Zouaven (Q3099178) : 2 matchs
+- RVVH (Q7278026) : 2 matchs
+- FC Oss (Q1149034) : 2 matchs
+- Barendrecht (Q1770402) : 2 matchs
+- VV Berkum (Q1819926) : 2 matchs
+- VV Dongen (Q1940777) : 2 matchs
+- VV Zwaluwen (Q13430429) : 2 matchs
+- SV OSS '20 (Q2197680) : 2 matchs
+- Quick '20 (Q2426060) : 2 matchs
+- MVV Alcides (Q2021042) : 2 matchs
+- HVV Te Werve (Q1855455) : 2 matchs
+- DVS'33 Ermelo (Q13430365) : 2 matchs
+- OFC (Q2861236) : 2 matchs
+- VV Hoogland (Q1985815) : 2 matchs
+- SV Huizen (Q13430398) : 2 matchs
+- Quick (Q519999) : 2 matchs
+- VV Sliedrecht (Q2450811) : 2 matchs
+- VV Scherpenzeel (Q2359851) : 2 matchs
+- Hollandia (Q2605219) : 2 matchs
+- GVV Unitas (Q2001457) : 2 matchs
+- Lisse (Q978325) : 2 matchs
+- Gemert (Q1771415) : 2 matchs
+- Urk (Q2197250) : 2 matchs
+- Dordrecht (Q1045811) : 2 matchs
+- Dongen (Q1940777) : 2 matchs
+- SV AWC (Q2231444) : 2 matchs
+- RKSV Nuenen (Q2671601) : 2 matchs
+- UDI '19 (Q14942630) : 2 matchs
+- RKSV Halsteren (Q2486075) : 2 matchs
+- HZVV (Q1820076) : 2 matchs
+- Hoogeveen (Q2554482) : 2 matchs
+- Eemdijk (Q2778494) : 2 matchs
+- Purmersteijn (Q2254901) : 2 matchs
+- Kloetinge (Q2243583) : 2 matchs
+- Bugsaş Spor (Q1351014) : 2 matchs
+- Fenerbahçe (Q6601875) : 2 matchs
+- Kayseri Erciyesspor (Q291297) : 2 matchs
+- Hacettepe (Q340133) : 2 matchs
+- Tarsus İdman Yurdu (Q1351085) : 2 matchs
+- Sivas Dört Eylül Belediyespor (Q6036237) : 2 matchs
+- Bayburt Grup Özel İdarespor (Q18018663) : 2 matchs
+- Diyarbakır B.B. (Q1231804) : 2 matchs
+- FBM Yaşamspor (Q12808733) : 2 matchs
+- Balıkesirspor Baltok (Q805909) : 2 matchs
+- Van Spor (Q815349) : 2 matchs
+- Kırıkkale Büyük Anadoluspor (Q25476576) : 2 matchs
+- Tekirdağspor (Q5362152) : 2 matchs
+- 52 Orduspor FK (Q113349346) : 2 matchs
+- 68 Aksaray Belediyespor (Q18176342) : 2 matchs
+- 1928 Bucaspor (Q18145129) : 2 matchs
+- Iğdır Futbol Kulübü (Q108368442) : 2 matchs
+- Mardin 1969 Spor (Q97205551) : 2 matchs
+- 24Erzincanspor (Q15729607) : 2 matchs
+- Van Spor FK (Q815349) : 2 matchs
+- Beyoğlu Yeniçarşıspor (Q18048306) : 2 matchs
+- Niğde Anadolu FK (Q18085174) : 2 matchs
+- Bayburt Özel İdare Spor (Q18018663) : 2 matchs
+- Sivas 4 Eylül FAŞ (Q6036237) : 2 matchs
+- Hes İlaç Afyonspor (Q21523894) : 2 matchs
+- Zonguldakspor (Q219935) : 2 matchs
+- Karaman (Q262579) : 2 matchs
+- Etimesgutspor (Q18411578) : 2 matchs
+- Galata (Q2706262) : 2 matchs
+- Karagümrük (Q1398111) : 2 matchs
+- Birkirkara (Q803976) : 2 matchs
+- Zestaponi (Q568664) : 2 matchs
+- Lusitanos (Q704873) : 2 matchs
+- Shakhter Karagandy (Q740666) : 2 matchs
+- Nõmme Kalju (Q752339) : 2 matchs
+- Celtic (Q19593) : 2 matchs
+- Fola Esch (Q1024468) : 2 matchs
+- Floriana (Q728557) : 2 matchs
+- Sheriff Tiraspol (Q210768) : 2 matchs
+- Shakhtyor Soligorsk (Q531866) : 2 matchs
+- Struga (Q30115933) : 2 matchs
+- Inter Club d'Escaldes (Q729512) : 2 matchs
+- Hapoel Be'er Sheva (Q986529) : 2 matchs
+- MOL Fehérvár (Q326811) : 2 matchs
+- Corvinul Hunedoara (Q1135735) : 2 matchs
+- Tottenham Hotspur (ENG) (Q18741) : 1 matchs
 - Juventus (ITA) (Q1422) : 1 matchs
 - Real Madrid (ESP) (Q8682) : 1 matchs
+- SV Linx (Q318129) : 1 matchs
+- TuS Dassendorf (Q2458681) : 1 matchs
+- 1. CfR Pforzheim (Q162007) : 1 matchs
+- BSC Hastedt (Q44126778) : 1 matchs
+- KSV Baunatal (Q464839) : 1 matchs
+- 1. FC Saarbrücken (Q157463) : 1 matchs
+- AEK Athen (GRE) (Q201584) : 1 matchs
 - Villarreal CF (ESP) (Q12297) : 1 matchs
-- Eintracht Frankfurt (GER) (Q38245) : 1 matchs
 - Manchester City (ENG) (Q50602) : 1 matchs
 - ACF Fiorentina (ITA) (Q2052) : 1 matchs
-- Real Betis (Q6101745) : 1 matchs
-- Real Madrid (Q8682) : 1 matchs
-- Athletic Bilbao (Q8687) : 1 matchs
+- Vojvodina (SRB) (Q207501) : 1 matchs
+- Sturm Graz (AUT) (Q124007617) : 1 matchs
+- FC Sheriff (MDA) (Q210768) : 1 matchs
+- Haringey Borough (Q6417465) : 1 matchs
+- Dulwich Hamlet (Q5313546) : 1 matchs
+- Boston United (Q894605) : 1 matchs
+- Eastbourne Borough (Q1278095) : 1 matchs
+- Canvey Island (Q2029340) : 1 matchs
+- AFC Sudbury (Q2613806) : 1 matchs
+- Rushall Olympic (Q18303) : 1 matchs
+- Chesham United (Q5092930) : 1 matchs
+- Kettering Town (Q1513377) : 1 matchs
+- Wuppertaler SV (Q170157) : 1 matchs
+- Kickers Offenbach (Q159936) : 1 matchs
+- Schwarz-Weiß Rehden (Q797022) : 1 matchs
+- TSG Balingen (Q879384) : 1 matchs
+- Atlas Delmenhorst (Q30090061) : 1 matchs
+- VfV Hildesheim (Q479289) : 1 matchs
+- SV Hemelingen (Q1237124) : 1 matchs
+- Unión Adarve (Q4651246) : 1 matchs
+- Parla Escuela (Q39057985) : 1 matchs
+- FC Südtirol (Q1387710) : 1 matchs
+- Feralpisalò (Q31821) : 1 matchs
+- Pordenone Calcio (Q257078) : 1 matchs
+- Venezia FC (Q501245) : 1 matchs
+- US Cremonese (Q759482) : 1 matchs
 - Othellos Athienou (Q2064202) : 1 matchs
 - ASIL Lysi (Q2697893) : 1 matchs
-- Sporting CP (Q75729) : 1 matchs
+- FCSR Obernai (Q5424787) : 1 matchs
+- Aviron Bayonnais (Q630112) : 1 matchs
+- US Colomiers (Q1407380) : 1 matchs
+- RC Roubaix (Q1271664) : 1 matchs
+- VV Smitshoek (Q2755128) : 1 matchs
+- VV Heerjansdam (Q2069326) : 1 matchs
+- ACV Assen (Q3262828) : 1 matchs
+- Rio Ave FC (Q622432) : 1 matchs
+- Farul Constanța (Q368104) : 1 matchs
+- SSV Jeddeloh (Q2207914) : 1 matchs
+- Harrow Borough (Q6138819) : 1 matchs
+- Rushden & Diamonds (Q1138515) : 1 matchs
+- Vauxhall Motors (Q264952) : 1 matchs
+- Droylsden (Q661543) : 1 matchs
+- Newport County (Q18523) : 1 matchs
+- East Thurrock United (Q5329527) : 1 matchs
+- Redbridge (Q2962908) : 1 matchs
+- Oxford City (Q5213276) : 1 matchs
+- Bath City (Q368500) : 1 matchs
+- Hinckley United (Q2579105) : 1 matchs
+- Cambridge City (Q2526204) : 1 matchs
+- Nuneaton Town (Q18524) : 1 matchs
+- Dorchester Town (Q2975925) : 1 matchs
+- Hastings United (Q5212948) : 1 matchs
+- Wimbledon (Q48851) : 1 matchs
+- Corby Town (Q4232689) : 1 matchs
+- AFC Telford United (Q18505) : 1 matchs
+- Gosport Borough (Q5587433) : 1 matchs
+- Worcester City (Q1882874) : 1 matchs
+- Northwich Victoria (Q18486) : 1 matchs
+- Barwell (Q4865958) : 1 matchs
+- F.C. United of Manchester (Q18274) : 1 matchs
+- Merstham (Q6417067) : 1 matchs
+- Westfields (Q7988786) : 1 matchs
+- St Albans City (Q2585894) : 1 matchs
+- Hyde United (Q18517) : 1 matchs
+- Shaw Lane (Q15277039) : 1 matchs
+- Leatherhead (Q5212701) : 1 matchs
+- Kingstonian (Q1988619) : 1 matchs
+- Weymouth (Q599356) : 1 matchs
+- Horsham (Q4118937) : 1 matchs
+- Cray Valley Paper Mills (Q5183026) : 1 matchs
+- Worthing (Q2676506) : 1 matchs
+- Spennymoor Town (Q7576302) : 1 matchs
+- Hornchurch (Q4500008) : 1 matchs
+- Stafford Rangers (Q18304) : 1 matchs
+- SC Pfullendorf (Q666024) : 1 matchs
+- Rot-Weiß Ahlen (Q170125) : 1 matchs
+- Schwarz-Weiß Essen (Q655059) : 1 matchs
+- Torgelower SV Greif (Q566179) : 1 matchs
+- Hallescher FC (Q316855) : 1 matchs
+- Rot Weiss Ahlen (Q170125) : 1 matchs
+- Eimsbütteler TV (Q468738) : 1 matchs
+- Germania Windeck (Q479283) : 1 matchs
+- FC Teningen (Q1387714) : 1 matchs
+- Offenburger FV (Q317679) : 1 matchs
+- FC Nöttingen (Q464066) : 1 matchs
+- SV Roßbach/Wied (Q325195) : 1 matchs
+- SG Aumund-Vegesack (Q327628) : 1 matchs
+- Neckarsulmer SU (Q15836472) : 1 matchs
+- SV Lippstadt (Q325014) : 1 matchs
+- 1860 Rosenheim (Q325265) : 1 matchs
+- TSG Pfeddersheim (Q1826578) : 1 matchs
+- Optik Rathenow (Q566165) : 1 matchs
+- VfR Neumünster (Q639506) : 1 matchs
+- FSV Optik Rathenow (Q566165) : 1 matchs
+- FC Astoria Walldorf (Q325270) : 1 matchs
+- SV Waldkirch (Q16942109) : 1 matchs
+- BSV Schwarz-Weiß Rehden (Q797022) : 1 matchs
+- USC Paloma (Q836832) : 1 matchs
+- HSV Barmbek-Uhlenhorst (Q566169) : 1 matchs
+- FV Ravensburg (Q1389938) : 1 matchs
+- Germania Egestorf/Langreder (Q1514109) : 1 matchs
+- SC Hauenstein (Q479357) : 1 matchs
+- Leher TS (Q1716001) : 1 matchs
+- 1. FC Rielasingen-Arlen (Q30066001) : 1 matchs
+- SV Morlautern (Q25303518) : 1 matchs
+- Lok Stendal (Q162299) : 1 matchs
+- Makkabi Berlin (Q476929) : 1 matchs
+- Viktoria Berlin (Q13426883) : 1 matchs
+- La Roda (Q1387287) : 1 matchs
+- Gandía (Q2633360) : 1 matchs
+- Oyonesa (Q2835621) : 1 matchs
+- Universidad Las Palmas (Q580953) : 1 matchs
+- Benidorm (Q2423014) : 1 matchs
+- Parla (Q431453) : 1 matchs
+- Jumilla (Q3325122) : 1 matchs
+- Alcobendas Sport (Q2265172) : 1 matchs
+- Cerceda (Q2044610) : 1 matchs
+- Palencia (Q856287) : 1 matchs
+- Caudal de Mieres (Q864963) : 1 matchs
+- Catarroja (Q581803) : 1 matchs
+- Arroyo (Q2654963) : 1 matchs
+- Villarrobledo (Q847206) : 1 matchs
+- Balompédica Linense (Q985272) : 1 matchs
+- Sariñena (Q3572544) : 1 matchs
+- El Palo (Q5010074) : 1 matchs
+- Tuilla (Q1995433) : 1 matchs
+- Condal (Q650869) : 1 matchs
+- UD San Fernando (Q44103645) : 1 matchs
+- Rápido de Bouzas (Q2793615) : 1 matchs
+- Comillas (Q96611750) : 1 matchs
+- Fraga (Q2345557) : 1 matchs
+- Ramón y Cajal (Q107395005) : 1 matchs
+- Illueca (Q13048793) : 1 matchs
+- Tarazona (Q7389527) : 1 matchs
+- Peña Azagresa (Q5010114) : 1 matchs
+- Atlético Antoniano (Q5008936) : 1 matchs
+- Rusadir (Q107394926) : 1 matchs
+- Titánico (Q213364) : 1 matchs
+- Montañesa (Q4888731) : 1 matchs
+- Tomares (Q105044185) : 1 matchs
+- Miengo (Q107395149) : 1 matchs
+- Móstoles (Q105081834) : 1 matchs
+- Guía (Q107395193) : 1 matchs
+- Cantolagua (Q20016783) : 1 matchs
+- Marino (Q2088196) : 1 matchs
+- Ribadumia (Q18544877) : 1 matchs
+- Rayo Vallecano (Q10300) : 1 matchs
+- Nalón (Q2437460) : 1 matchs
+- Aldeano (Q2919766) : 1 matchs
+- Victoria (Q109576829) : 1 matchs
+- Villa de Fortuna (Q113987963) : 1 matchs
+- Laguna (Q5010092) : 1 matchs
+- Cayón (Q2482501) : 1 matchs
+- Unami (Q12221122) : 1 matchs
+- Montijo (Q109851866) : 1 matchs
+- Solares (Q507489) : 1 matchs
+- Brea (Q5010048) : 1 matchs
+- San Roque de Lepe (Q1023220) : 1 matchs
+- Vélez (Q7944514) : 1 matchs
+- Amigó (Q115816275) : 1 matchs
+- Algar (Q115820459) : 1 matchs
+- Santa Amalia (Q5010131) : 1 matchs
+- Montilla (Q6022790) : 1 matchs
+- Fuentes (Q13048783) : 1 matchs
+- Huétor Tájar (Q5773818) : 1 matchs
+- Utrera (Q5774165) : 1 matchs
+- L'Alcora (Q115822153) : 1 matchs
+- Vimenor (Q5010954) : 1 matchs
+- Cirbonero (Q5008939) : 1 matchs
+- Pradejón (Q5773982) : 1 matchs
+- Hernán Cortés (Q122955746) : 1 matchs
+- Tardienta (Q16446718) : 1 matchs
+- Monte (Q124097617) : 1 matchs
+- Llerenense (Q111952592) : 1 matchs
+- Ursaria (Q111947397) : 1 matchs
+- Manchego (Q16549768) : 1 matchs
+- San Tirso (Q20547684) : 1 matchs
+- Sonseca (Q127109706) : 1 matchs
+- Dolorense (Q127417211) : 1 matchs
+- Gévora (Q129408632) : 1 matchs
+- Lanzarote (Q1784474) : 1 matchs
+- Móstoles URJC (Q20978121) : 1 matchs
+- Ontiñena (Q127393770) : 1 matchs
+- Textil Escudo (Q964211) : 1 matchs
+- Getxo (Q1648756) : 1 matchs
+- Campanario (Q134984801) : 1 matchs
+- Inter de Valdemoro (Q134984624) : 1 matchs
+- Alberite (Q5009481) : 1 matchs
+- Lourdes (Q5010094) : 1 matchs
+- Los Garres (Q110588721) : 1 matchs
+- Universitario (Q115803908) : 1 matchs
+- Sámano (Q104853288) : 1 matchs
+- Atlètic Lleida (Q125481445) : 1 matchs
+- Roda (Q48845901) : 1 matchs
+- Torrent (Q55642410) : 1 matchs
+- Puente Genil (Q55606322) : 1 matchs
+- Sant Rafel (Q5775025) : 1 matchs
+- Talayuela (Q140053096) : 1 matchs
+- Tedeón (Q5010140) : 1 matchs
+- San José (Q107613067) : 1 matchs
+- Tavernes de la Valldigna (Q140795790) : 1 matchs
+- Atlético Unión Güímar (Q38037194) : 1 matchs
+- Calamocha (Q13048791) : 1 matchs
+- Pamplona (Q956779) : 1 matchs
+- Castellonense (Q6156969) : 1 matchs
+- Tarancón (Q96374191) : 1 matchs
+- Taranto (Q29400) : 1 matchs
+- Piacenza (Q459794) : 1 matchs
+- Barletta (Q2095185) : 1 matchs
+- Pontisola (Q1131416) : 1 matchs
+- Savona (Q1681805) : 1 matchs
+- Lanciano (Q8648) : 1 matchs
+- S.P.A.L. (Q13385) : 1 matchs
+- Modena (Q8408) : 1 matchs
+- Campodarsego (Q20990733) : 1 matchs
+- Carrarese (Q650365) : 1 matchs
+- Adriese (Q4004936) : 1 matchs
+- Pro Patria (Q777337) : 1 matchs
+- Imolese (Q3149156) : 1 matchs
+- Nice (Q185163) : 1 matchs
+- AS Poissy (Q2843267) : 1 matchs
+- Vannes (Q870173) : 1 matchs
+- Sète 34 (Q940001) : 1 matchs
+- Monts (Q3323135) : 1 matchs
+- Guichen (Q109507595) : 1 matchs
+- US Matoury (Q3547516) : 1 matchs
+- AS Saint-Louisienne (Q260659) : 1 matchs
+- ES Paulhan-Pézenas (Q24944197) : 1 matchs
+- CS Meaux (Q2932033) : 1 matchs
+- Lens (Q191843) : 1 matchs
+- Montpellier (Q19513) : 1 matchs
+- Montceau-les-Mines (Q1387379) : 1 matchs
+- Châteaubriant (Q3562988) : 1 matchs
+- Morne-à-l'Eau (Q290486) : 1 matchs
+- Consolat Marseille (Q3117572) : 1 matchs
+- Agouado (Q25067825) : 1 matchs
+- Selongey (Q2364284) : 1 matchs
+- Louhans-Cuiseaux (Q747693) : 1 matchs
+- Espaly (Q118566433) : 1 matchs
+- Changé (Q3550524) : 1 matchs
+- Montagnarde (Q2471679) : 1 matchs
+- La Rochelle (Q3055035) : 1 matchs
+- Luçon (Q3555461) : 1 matchs
+- Golden Lion (Q21070782) : 1 matchs
+- Marck (Q290406) : 1 matchs
+- Vimy (Q109507747) : 1 matchs
+- Prix-lès-Mézières (Q4654480) : 1 matchs
+- Panazol (Q109975480) : 1 matchs
+- Sens (Q3076588) : 1 matchs
+- Reims Sainte-Anne (Q7310187) : 1 matchs
+- Gonfreville (Q5324184) : 1 matchs
+- RC Besançon (Q1515369) : 1 matchs
+- Sainte-Marienne (Q3547531) : 1 matchs
+- Saint-Louis Neuweg (Q2649744) : 1 matchs
+- Béziers (Q2619514) : 1 matchs
+- Mont-de-Marsan (Q3496138) : 1 matchs
+- Libourne (Q1387311) : 1 matchs
+- Beauvais (Q298235) : 1 matchs
+- GFC Ajaccio (Q627334) : 1 matchs
+- Sannois-Saint-Gratien (Q265105) : 1 matchs
+- Fréjus Saint-Raphaël (Q290481) : 1 matchs
+- Poitiers FC (Q3393891) : 1 matchs
+- FC Vaulx-en-Velin (Q20724643) : 1 matchs
+- US Roye-Noyon (Q21027494) : 1 matchs
+- Blois Foot 41 (Q2656996) : 1 matchs
+- CS Louhans-Cuiseaux (Q747693) : 1 matchs
+- AJ Petite-Île (Q2406082) : 1 matchs
+- RC Épernay Champagne (Q3416282) : 1 matchs
+- AS Tournefeuille (Q4654490) : 1 matchs
+- US Chantilly (Q3550541) : 1 matchs
+- Sud Nivernais Imphy Decize (Q427436) : 1 matchs
+- SS Jeanne d'Arc (Q2578086) : 1 matchs
+- Luzenac AP (Q799185) : 1 matchs
+- FC La Chapelle-des-Marais (Q5425024) : 1 matchs
+- AS La Châtaigneraie (Q4654459) : 1 matchs
+- AS Marck (Q290406) : 1 matchs
+- US Vimy (Q109507747) : 1 matchs
+- AS Beaune (Q2893252) : 1 matchs
+- FC Melun (Q3547510) : 1 matchs
+- Aiglon du Lamentin (Q2827854) : 1 matchs
+- USSA Vertou (Q16682015) : 1 matchs
+- RCS La Chapelle (Q3415104) : 1 matchs
+- Besançon Football (Q28406265) : 1 matchs
+- Golden Star (Q3110105) : 1 matchs
+- AJ Saint-Georges (Q4652106) : 1 matchs
+- US Sainte-Marienne (Q3547531) : 1 matchs
+- Villemomble Sports (Q1785786) : 1 matchs
+- Moulins Yzeure Foot (Q298518) : 1 matchs
+- La Flèche RC (Q3416257) : 1 matchs
+- Aviron Bayonnais FC (Q791128) : 1 matchs
+- Olympique Grande-Synthe (Q3351683) : 1 matchs
+- Thonon Évian FC (Q333838) : 1 matchs
+- US Lesquin (Q3550553) : 1 matchs
+- Castelnau Le Crès FC (Q2247835) : 1 matchs
+- US Changé (Q3550524) : 1 matchs
+- Aubagne FC (Q21007975) : 1 matchs
+- Jura Dolois Football (Q3190133) : 1 matchs
+- RC Vichy (Q3416265) : 1 matchs
+- Luçon FC (Q3555461) : 1 matchs
+- USJA Carquefou (Q1622419) : 1 matchs
+- Le Geldar De Kourou (Q2819409) : 1 matchs
+- JA Armentières (Q779582) : 1 matchs
+- FC Chambly Oise (Q3076567) : 1 matchs
+- SC Marnaval (Q3494068) : 1 matchs
+- Entente Feignies Aulnoye FC (Q2948398) : 1 matchs
+- Olympique Noisy-le-Sec (Q3351693) : 1 matchs
+- Jarville JF (Q3162811) : 1 matchs
+- AS Montferrand Football (Q109507507) : 1 matchs
+- FC Girondins de Bordeaux (Q172476) : 1 matchs
+- Thaon (Q3055044) : 1 matchs
+- FCMB (Q1387379) : 1 matchs
+- Canet Roussillon (Q674263) : 1 matchs
+- Biesheim (Q2868123) : 1 matchs
+- Bayeux (Q2892242) : 1 matchs
+- Pontivy (Q3095380) : 1 matchs
+- Le Puy (Q3226092) : 1 matchs
+- Olympique de Cayenne (Q98098665) : 1 matchs
+- AS Tefana (Q2376269) : 1 matchs
+- US Tourcoing (Q455221) : 1 matchs
+- FC Balagne (Q3063004) : 1 matchs
+- FC Versailles 78 (Q3076595) : 1 matchs
+- ESA Brive (Q1275867) : 1 matchs
+- FC Chalon (Q3076561) : 1 matchs
+- Vitória de Guimarães (Q223450) : 1 matchs
+- Alba (Q9183750) : 1 matchs
+- Serzedelo (Q5513109) : 1 matchs
+- Oliveira do Bairro (Q9171519) : 1 matchs
+- Infesta (Q429345) : 1 matchs
+- Lousada (Q2868242) : 1 matchs
+- Futebol Benfica (Q5010930) : 1 matchs
+- Quarteirense (Q5010002) : 1 matchs
+- Tocha (Q10388003) : 1 matchs
+- Oeiras (Q16494890) : 1 matchs
+- Casa Pia (Q1046440) : 1 matchs
+- Ponte da Barca (Q16494892) : 1 matchs
+- Nogueirense (Q9634133) : 1 matchs
+- Salgueiros 08 (Q1754163) : 1 matchs
+- A.D. Oliveirense (Q17507120) : 1 matchs
+- Vieira (Q7928260) : 1 matchs
+- Oliveira do Douro (Q109409436) : 1 matchs
+- Argozelo (Q23763797) : 1 matchs
+- Bustelo (Q7389374) : 1 matchs
+- Lusitânia de Lourosa (Q6705180) : 1 matchs
+- Lusitano VRSA (Q3267804) : 1 matchs
+- Torre de Moncorvo (Q3118228) : 1 matchs
+- Clube Condeixa (Q98348094) : 1 matchs
+- Lusitano de Vildemoinhos (Q10321025) : 1 matchs
+- Esmoriz (Q1438003) : 1 matchs
+- Sp. Lamego (Q598134) : 1 matchs
+- Peniche (Q3118230) : 1 matchs
+- União de Tomar (Q4475719) : 1 matchs
+- Sp. Covilhã (Q1891367) : 1 matchs
+- União Almeirim (Q10388035) : 1 matchs
+- Lusitânia dos Açores (Q953331) : 1 matchs
+- Canelas (Q18480063) : 1 matchs
+- Tomar (Q4475719) : 1 matchs
+- Fazendense (Q109258830) : 1 matchs
+- Ericeirense (Q10291755) : 1 matchs
+- Ovarense (Q290884) : 1 matchs
+- Estrela da Amadora (Q838134) : 1 matchs
+- Carapinheirense (Q106325419) : 1 matchs
+- Sesimbra (Q2474559) : 1 matchs
+- Oriental de Lisboa (Q2749186) : 1 matchs
+- Fabril (Q808788) : 1 matchs
+- Salgueiros (Q1754163) : 1 matchs
+- Macedo de Cavaleiros (Q2980324) : 1 matchs
+- União de Lamas (Q844323) : 1 matchs
+- Alvarenga (Q104868698) : 1 matchs
+- Elvas (Q3347784) : 1 matchs
+- União de Coimbra (Q1601698) : 1 matchs
+- Estrela de Vendas Novas (Q9169200) : 1 matchs
+- União Montemor (Q10291950) : 1 matchs
+- Comércio e Indústria (Q10388036) : 1 matchs
+- Valadares (Q18469955) : 1 matchs
+- Mêda (Q7389385) : 1 matchs
+- Atlético Reguengos (Q757464) : 1 matchs
+- Lamelas (Q122609090) : 1 matchs
+- Santarém (Q3551888) : 1 matchs
+- Resende (Q106468347) : 1 matchs
+- Vila Caiz (Q141858417) : 1 matchs
+- Fabril do Barreiro (Q808788) : 1 matchs
+- B-SAD (Q59212899) : 1 matchs
+- SVL (Q2222680) : 1 matchs
+- SHO (Q2674502) : 1 matchs
+- Deurne (Q2079677) : 1 matchs
+- EHC/Heuts (Q2454955) : 1 matchs
+- Smitshoek (Q2755128) : 1 matchs
+- Ajax Zaterdag (Q108749732) : 1 matchs
+- HBS Craeyenhout (Q2713355) : 1 matchs
+- SV DOSKO (Q2262783) : 1 matchs
+- Vitesse Arnhem (Q219233) : 1 matchs
+- WKE (Q1770237) : 1 matchs
+- SC Feyenoord (Q2916246) : 1 matchs
+- WKE Emmen (Q1770237) : 1 matchs
+- AVV Swift (Q2621671) : 1 matchs
+- AFC Ajax Amateurs (Q108749732) : 1 matchs
+- VV De Meern (Q14512259) : 1 matchs
+- SDC Putten (Q2181449) : 1 matchs
+- VV Alverna (Q2227574) : 1 matchs
+- SV DFS (Q2672610) : 1 matchs
+- DZC '68 (Q4394443) : 1 matchs
+- VV Ter Leede (Q3501788) : 1 matchs
+- SDO Bussum (Q2110715) : 1 matchs
+- Drachtster Boys (Q13135753) : 1 matchs
+- SV TOP (Q14294770) : 1 matchs
+- DUNO D. (Q2471339) : 1 matchs
+- Sportclub Silvolde (Q3230210) : 1 matchs
+- Ter Leede (Q3501788) : 1 matchs
+- DOS Kampen (Q2233740) : 1 matchs
+- Roda '46 (Q2251004) : 1 matchs
+- VV Buitenpost (Q2732462) : 1 matchs
+- NEC Nijmegen (Q318348) : 1 matchs
+- Blauw Geel’38/JUMBO (Q1974241) : 1 matchs
+- DEM RKVV (Q2057034) : 1 matchs
+- VV Goes (Q2457135) : 1 matchs
+- Unitas (Q2001457) : 1 matchs
+- DEM (Q2057034) : 1 matchs
+- AGB (Q16828149) : 1 matchs
+- VPV Purmersteijn (Q2254901) : 1 matchs
+- VV Baronie (Q256415) : 1 matchs
+- VV Jubbega (Q2572184) : 1 matchs
+- d'Olde Veste (Q2516601) : 1 matchs
+- HVCH (Q1938539) : 1 matchs
+- RKSV HBC (Q2800651) : 1 matchs
+- RKVV EVV (Q2120165) : 1 matchs
+- RKAVV (Q2664043) : 1 matchs
+- AFC Ajax (Q81888) : 1 matchs
+- d'Olde Veste '54 (Q2516601) : 1 matchs
+- FC Aalsmeer (Q18655100) : 1 matchs
+- VV Heino (Q5858990) : 1 matchs
+- RBC Roosendaal (Q1053450) : 1 matchs
+- Volendam (Q738060) : 1 matchs
+- Longa '30 (Q14942172) : 1 matchs
+- Elinkwijk (Q3213032) : 1 matchs
+- Be Quick 1887 (Q2599914) : 1 matchs
+- AFC '34 (Q13427600) : 1 matchs
+- Hercules (Q4489033) : 1 matchs
+- GOES (Q2457135) : 1 matchs
+- 's-Gravenzande (Q13632310) : 1 matchs
+- ATC '65 (Q2021612) : 1 matchs
+- Zwaluwen (Q13430429) : 1 matchs
+- Emmen (Q1061627) : 1 matchs
+- İstanbul B.B. (Q857938) : 1 matchs
+- Gaziosmanpaşaspor (Q961059) : 1 matchs
+- Mersin İdman Yurdu (Q929360) : 1 matchs
+- Çankırıspor (Q272623) : 1 matchs
+- Belediye Vanspor (Q815349) : 1 matchs
+- Niğde Belediyespor (Q18085174) : 1 matchs
+- Kartalspor (Q1170018) : 1 matchs
+- İskenderun Demir Çelikspor (Q344068) : 1 matchs
+- Anadolu Selçukluspor (Q483741) : 1 matchs
+- TKİ Tavşanlı Linyitspor (Q1628465) : 1 matchs
+- İstanbul Başakşehir (Q857938) : 1 matchs
+- Karsspor (Q2609191) : 1 matchs
+- Orhangazi Belediyespor (Q2030387) : 1 matchs
+- Van BBSK (Q815349) : 1 matchs
+- Altındağ (Q682981) : 1 matchs
+- Yalovaspor (Q1356276) : 1 matchs
+- Ofspor (Q999346) : 1 matchs
+- Sancaktepe FK (Q6075910) : 1 matchs
+- Çankaya FK (Q6091798) : 1 matchs
+- Serhat Ardahan (Q104842168) : 1 matchs
+- Sökespor (Q2793501) : 1 matchs
+- Adıyaman (Q61073889) : 1 matchs
+- Çankırı (Q209925) : 1 matchs
+- Yeni Mersin İdman Yurdu (Q97210255) : 1 matchs
+- Diyarbekirspor (Q19613117) : 1 matchs
+- İzmir Çoruhlu FK (Q819322) : 1 matchs
+- Çorluspor 1947 (Q6090437) : 1 matchs
+- GMG Kastamonuspor (Q61076861) : 1 matchs
+- Beykoz Anadolu (Q15060070) : 1 matchs
+- Çankaya SK (Q6091798) : 1 matchs
+- Iğdır FK (Q108368442) : 1 matchs
+- Beyoğlu Yeni Çarşı (Q18048306) : 1 matchs
+- Kırıkkale (Q25476576) : 1 matchs
+- Uzunköprüspor (Q6041361) : 1 matchs
+- Güzide Gebzespor (Q4300768) : 1 matchs
+- Serikspor (Q61073910) : 1 matchs
+- Amedspor (Q1231804) : 1 matchs
+- Inter Baku (Q723471) : 1 matchs
+- Koper (Q44305) : 1 matchs
+- Dinamo Tirana (Q34120) : 1 matchs
+- Unirea Urziceni (Q324596) : 1 matchs
+- Sturm Graz (Q124007617) : 1 matchs
+- Bangor City (Q264129) : 1 matchs
+- Twente (Q19603) : 1 matchs
+- Daugava Daugavpils (Q337049) : 1 matchs
+- Skënderbeu (Q73996) : 1 matchs
+- The New Saints (Q390183) : 1 matchs
+- Strømsgodset (Q7482049) : 1 matchs
+- IFK Norrköping (Q329607) : 1 matchs
+- Trepça '89 (Q1718620) : 1 matchs
+- Europa (Q856024) : 1 matchs
+- Spartaks Jūrmala (Q2093921) : 1 matchs
+- Honvéd (Q275612) : 1 matchs
+- Vardar (Q335190) : 1 matchs
+- Cork City (Q932284) : 1 matchs
+- Tre Fiori (Q506224) : 1 matchs
+- Lokomotiva Zagreb (Q959086) : 1 matchs
+- Connah's Quay Nomads (Q1526049) : 1 matchs
+- RFS (Q995093) : 1 matchs
+- Valmiera (Q2038822) : 1 matchs
+- Hamrun Spartans (Q343030) : 1 matchs
+- UE Santa Coloma (Q647795) : 1 matchs
+- ML Vitebsk (Q281780) : 1 matchs
+- Kauno Žalgiris (Q12654411) : 1 matchs
+- Kairat (Q420594) : 1 matchs
+- Union Saint-Gilloise (Q196160) : 1 matchs
+- Chelsea (Q9616) : 1 matchs
+- Wolfsberger AC (Q694484) : 1 matchs
+- Engordany (Q917613) : 1 matchs
+- AGF (Q301431) : 1 matchs
+- Sumgayit (Q260200) : 1 matchs
+- IFK Göteborg (Q201567) : 1 matchs
+- OFI (Q931704) : 1 matchs
+- Renova (Q238504) : 1 matchs
+- VfL Wolfsburg (Q101859) : 1 matchs
+- Čukarički (Q213161) : 1 matchs
+- Vestri (Q113407279) : 1 matchs
