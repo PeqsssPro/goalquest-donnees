@@ -1,0 +1,40 @@
+# Fiches équipes
+
+- 3921 fiches, 550 avec couleurs.
+- 35 noms regroupés avec un club de la carte :
+
+  - AC Cesena → Cesena Football Club
+  - Al Masry Club → Al-Masry Club
+  - Alverca → FC Alverca
+  - Amed → Amed SK (à l'extérieur seulement)
+  - Andorra → Futbol Club Andorra (à l'extérieur seulement)
+  - Asociación Deportiva Ceuta → AD Ceuta FC
+  - Bahia BA → EC Bahia
+  - Baník Ostrava → FC Baník Ostrava
+  - Casa Pia AC → Casa Pia Atlético Clube
+  - Casa Pia → Casa Pia Atlético Clube
+  - Ceramica Cleopatra → Ceramica Cleopatra Football Club
+  - Corinthians SP → Sport Club Corinthians Paulista
+  - Coritiba PR → Coritiba FC
+  - Corvinul Hunedoara → FC Corvinul Hunedoara (à l'extérieur seulement)
+  - Cultural Leonesa → Cultural y Deportiva Leonesa
+  - ENPPI Club → El Sharkia Enppi SC
+  - FC Andorra → Futbol Club Andorra
+  - FC Limonest Dardilly Saint-Didier → Football Club Limonest Dardilly Saint-Didier (à l'extérieur seulement)
+  - FC Limonest Saint-Didier → Football Club Limonest Dardilly Saint-Didier
+  - FC Noah → Football Club Noah
+  - FH → FH men's football
+  - FK Pardubice 1899 → FK Pardubice
+  - National Bank SC → National Bank of Egypt Sporting Club
+  - Náxara → Náxara CD (à l'extérieur seulement)
+  - Qingdao West Coast → Qingdao West Coast Football Club
+  - Real Betis Balompié → Betis Balompié
+  - Real Betis → Betis Balompié
+  - Remo PA → Clube do Remo
+  - Saint-Malo → US Saint-Malo (à l'extérieur seulement)
+  - Saint-Pryvé Saint-Hilaire FC → Saint-Pryvé Saint-Hilaire Football Club
+  - Sevilla Atlético → Sevilla Atlético Club
+  - Shenzhen Peng City → Shenzhen Peng City Football Club
+  - Slovan Bratislava → ŠK Slovan Bratislava
+  - UCAM Murcia → UCAM Murcia CF
+  - US Thionville Lusitanos → US Thionville-Lusitanos (à l'extérieur seulement)
