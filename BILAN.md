@@ -1,0 +1,446 @@
+# Matchs des stades : bilan
+
+- 84496 matchs rangés dans 703 stades (11120 matchs sans stade sur la carte).
+- 1298 équipes, 348 non reconnues sur Wikidata.
+
+## Saisons disponibles par compétition
+
+- ar.1 (Liga Profesional) : 2018-19, 2019-20, 2025
+- at.1 (Bundesliga autrichienne) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26
+- at.2 (2. Liga autrichienne) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- at.cup (Coupe d’Autriche) : 2018-19, 2019-20, 2020-21
+- au.1 (A-League) : 2018-19, 2024-25
+- be.1 (Jupiler Pro League) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- br.1 (Brasileirão Série A) : 2019, 2020, 2025, 2026
+- br.2 (Brasileirão Série B) : 2025
+- ch.1 (Super League suisse) : 2014-15, 2018-19, 2019-20, 2020-21
+- ch.2 (Challenge League) : 2019-20, 2020-21
+- cn.1 (Chinese Super League) : 2019, 2020, 2025
+- co.1 (Primera A) : 2025
+- copa.l (Copa Libertadores) : 2025
+- cz.1 (Chance Liga) : 2018-19, 2020-21
+- de.1 (Bundesliga) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- de.2 (2. Bundesliga) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26
+- de.3 (3. Liga) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21
+- de.cup (Coupe d’Allemagne) : 2018-19, 2019-20, 2020-21
+- dz.1 (Ligue 1 algérienne) : 2024-25
+- eg.1 (Premier League égyptienne) : 2024-25
+- en.1 (Premier League) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- en.2 (Championship) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- en.3 (League One) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- en.4 (League Two) : 2010-11, 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- es.1 (LaLiga) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- es.2 (LaLiga 2) : 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- fr.1 (Ligue 1) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- fr.2 (Ligue 2) : 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- gr.1 (Super League grecque) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- hu.1 (NB I) : 2018-19, 2020-21
+- it.1 (Serie A) : 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- it.2 (Serie B) : 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- jp.1 (J1 League) : 2019, 2020, 2025
+- ma.1 (Botola Pro) : 2024-25
+- mls (MLS) : 2025
+- mx.1 (Liga MX) : 2018-19, 2019-20, 2020-21, 2024-25
+- nl.1 (Eredivisie) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- pt.1 (Liga Portugal) : 2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25, 2025-26, 2026-27
+- ru.1 (Premier-Liga russe) : 2018-19, 2019-20, 2020-21
+- ru.2 (FNL) : 2019-20
+- sco.1 (Scottish Premiership) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- tr.1 (Süper Lig) : 2018-19, 2019-20, 2020-21, 2024-25, 2025-26
+- tr.2 (1. Lig) : 2019-20
+- uefa.cl (Ligue des champions) : 2011-12, 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2024-25
+
+## Équipes non reconnues
+
+- 1. CfR Pforzheim
+- 1. FC Düren
+- 1. FC Lok Stendal
+- 1. FC Rielasingen-Arlen
+- 1. FK Příbram
+- 1. Wiener Neustädter SC
+- AC Ajaccio
+- AC Arles-Avignon
+- AE Kifisias
+- AE Lárissa
+- AS Béziers
+- AS Koma Elektra
+- ASK Ebreichsdorf
+- ASK Voitsberg
+- ASK-BSC Bruck/Leitha
+- ASKÖ Gmünd
+- ASKÖ Köttmannsdorf
+- ASKÖ Oedt
+- ASV Draßburg
+- ASV Schrems
+- ASV Siegendorf
+- ATSV Stadl-Paura
+- ATSV Wolfsberg
+- AVS
+- Adana Demirspor
+- Adanaspor
+- Akhisar Belediyespor
+- Al Masry Club
+- Albirex Niigata
+- Aldershot Town
+- Almere City FC
+- Altay Izmir
+- Amazonas FC AM
+- América MG
+- Antalyaspor
+- Apollon Smyrnis
+- Arsenal Tula
+- Arsenal de Sarandí
+- Athletic MG
+- Atlas Delmenhorst
+- Atlético Goianiense
+- Avaí SC
+- BSC Hastedt
+- Bahia BA
+- Balıkesirspor
+- Baník Ostrava
+- Barrow AFC
+- Beijing Guoan
+- Beijing Renhe FC
+- Belenenses SAD
+- Boavista
+- Boavista FC
+- Bodrum FK
+- Boluspor
+- Botafogo RJ
+- Botafogo SP
+- Budafoki MTE
+- Bursaspor
+- Bury FC
+- CD Aves
+- CD Blooming (BOL)
+- CD Feirense
+- CD Iquique (CHI)
+- CD Tondela
+- CD Veracruz
+- CF Fuenlabrada
+- CR Brasil AL
+- CR Khemis Zemamra
+- CS Cristal (PER)
+- CSA AL
+- Carlisle United
+- Casa Pia AC
+- Ceará CE
+- Ceará SC
+- Ceramica Cleopatra
+- Chamois Niortais
+- Changchun Yatai
+- Chongqing Lifan
+- Club Alianza Lima (PER)
+- Club Bolívar (BOL)
+- Club The Strongest (BOL)
+- Club Universitario de Deportes (PER)
+- Colón de Santa Fe
+- Corinthians SP
+- Coritiba FBC
+- Coritiba PR
+- Criciúma SC
+- Cuiabá MT
+- Dagenham & Redbridge
+- Dalian Pro
+- Dalian Yifang FC
+- De Graafschap
+- Denizlispor
+- Deutschlandsberger SC
+- Diósgyöri VTK
+- Dornbirner SV
+- Dynamo České Budějovice
+- EC Juventude
+- ES Mostaganem
+- Enisey Krasnoyarsk
+- Envigado FC
+- Eskişehirspor
+- Eyüpspor
+- FBC Melgar (PER)
+- FC 08 Villingen
+- FC Aarau
+- FC Admira Wacker
+- FC Alberschwende
+- FC Alverca
+- FC Andorra
+- FC Blau Weiß Linz
+- FC Chiasso
+- FC Deutschkreutz
+- FC Dornbirn
+- FC Emmen
+- FC Gleisdorf 09
+- FC Gratkorn
+- FC Hertha Wels
+- FC Juniors OÖ
+- FC Kitzbühel
+- FC Kufstein
+- FC Langenegg
+- FC Lendorf
+- FC Marchfeld Donauauen
+- FC Marchfeld Mannsdorf
+- FC Martigues
+- FC Mauerwerk
+- FC Oberneuland
+- FC Pinzgau Saalfelden
+- FC Schaffhausen
+- FC Stadlau
+- FC Trenkwalder Admira
+- FC Viktoria 1889 Berlin
+- FC Vizela
+- FC Volendam
+- FC Wil 1900
+- FC Winterthur
+- FC Wolfurt
+- FC Zell am See
+- FCM Traiskirchen
+- FCV Dender EH
+- FK Dukla Praha
+- FK Khimki
+- FK Shakhtar Donetsk (UKR)
+- FK Sochi
+- FK Ufa
+- FK Ural
+- FSV Salmrohr
+- FV Austria XIII
+- FV Engers 07
+- Fatih Karagümrük
+- Fehérvár FC
+- Ferroviária SP
+- First Vienna FC
+- Floridsdorfer AC
+- Forest Green Rovers
+- Fortaleza CE
+- Fortaleza EC
+- Fortaleza EC (BRA)
+- Future FC
+- GD Chaves
+- Gazélec FC Ajaccio
+- Germania Halberstadt
+- Ghazl Al Mehalla
+- Giresunspor
+- Girondins Bordeaux
+- Godoy Cruz
+- Goiás GO
+- Grêmio Novorizontino SP
+- Guangzhou Evergrande
+- Hamilton Academical
+- Haras El Hodood
+- Harrogate Town
+- Hartlepool United
+- Hassania US Agadir
+- Hatayspor
+- Hebei China Fortune
+- Heracles Almelo
+- Hereford United
+- Hokkaido Consadole Sapporo
+- Ismaily
+- JS Soualem
+- Jiāngsū Sūníng
+- Júbilo Iwata
+- K Beerschot VA
+- KAS Eupen
+- KFC Uerdingen 05
+- KSV Baunatal
+- KSV Superfund
+- KV Oostende
+- Kapfenberger SV 1919
+- Kayserispor
+- Keçiörengücü
+- Kisvárda FC
+- Lamia
+- Livingston FC
+- Lobos BUAP
+- Lokomotiv Moskva
+- Lokomotiv Moskva (RUS)
+- MC El Bayadh
+- MFK Karviná
+- MKE Ankaragücü
+- MOL Vidi FC
+- MTV Eintracht Celle
+- Macclesfield Town
+- Maghrib de Fès
+- Matsumoto Yamaga
+- Meizhou Hakka
+- Menemen Belediyespor
+- Mezőkövesdi SE
+- Monarcas Morelia
+- Morecambe FC
+- N.N.
+- NAC Breda
+- NC Magra
+- National Bank SC
+- Neuchâtel Xamax FCS
+- Oita Trinita
+- Olympique Akbou
+- Olympique de Safi
+- Operário Ferroviário PR
+- Osmanlıspor FK
+- PAS Giannina
+- Panionios GSS
+- Panserraikos
+- Paradou AC
+- Patronato de Paraná
+- Paysandu PA
+- Paços de Ferreira
+- Portimonense SC
+- Qingdao Hainiu
+- Qingdao Huanghai
+- Qingdao West Coast
+- RB Bragantino
+- RKC Waalwijk
+- RSV Meinerzhagen
+- Rayo Vallecano
+- Rayo Vallecano de Madrid
+- Red Bull Bragantino
+- Remo PA
+- Ross County FC
+- Rot-Weiß Koblenz
+- Rotor Volgograd
+- Royal Excel Mouscron
+- SAK Klagenfurt
+- SBV Vitesse
+- SC Farense
+- SC Kalsdorf
+- SC Kriens
+- SC Magna Wiener Neustadt
+- SC Neusiedl/See 1919
+- SC Pinkafeld
+- SC Recife
+- SC Retz
+- SC Schwaz
+- SC Team Wiener Linien
+- SC Weiz
+- SC Wiener Viktoria
+- SC/ESV Parndorf
+- SFC Opava
+- SK Austria Klagenfurt
+- SK Maria Saal
+- SK Treibach
+- SKN St. Pölten
+- SKU Amstetten
+- SPAL 2013 Ferrara
+- SSV Jeddeloh II
+- SV Drochtersen/Assel
+- SV Gloggnitz
+- SV Grödig
+- SV Hall
+- SV Horn
+- SV Lafnitz
+- SV Leobendorf
+- SV Linx
+- SV Mattersburg
+- SV Neuberg
+- SV Seekirchen
+- SV St. Jakob/Rosental
+- SV Straßwalchen
+- SV Stripfing/Weiden
+- SV Todesfelde
+- SV Wallern
+- SV Wörgl
+- SVG Reichenau
+- Sagan Tosu
+- San Antonio Bulo Bulo (BOL)
+- San Martín de San Juan
+- San Martín de Tucumán
+- Sanfrecce Hiroshima
+- Schwarz-Weiß Bregenz
+- Scunthorpe United
+- Sevilla Atlético
+- Shakhtar Donetsk (UKR)
+- Shenzhen FC
+- Shenzhen Peng City
+- Shijiazhuang Ever Bright
+- Shonan Bellmare
+- Sieger EF
+- Sivasspor
+- Southend United
+- Sport Recife PE
+- Sporting Lokeren
+- Stade Lausanne-Ouchy
+- Szombathelyi Haladás
+- TSV Havelse
+- TSV St. Johann
+- TSV Steinbach Haiger
+- Tianjin Tianhai
+- Torquay United
+- TuS Bad Gleichenberg
+- TuS Dassendorf
+- TuS Erndtebrück
+- Türkgücü München
+- UCAM Murcia CF
+- UE Llagostera
+- US Biskra
+- USV Allerheiligen
+- USV Mettersdorf
+- USV Scheiblingkirchen-Warth
+- USV St. Anna
+- Union Edelweiß Linz
+- Union Fürstenwalde
+- Union Gurten
+- Union Vöcklamarkt
+- Unión Magdalena
+- VVV-Venlo
+- Vegalta Sendai
+- VfB Eichstätt
+- VfB Hohenems
+- Vila Nova GO
+- Virtus Lanciano
+- Vitesse
+- Vitória Setúbal
+- Volta Redonda RJ
+- Vorwärts Steyr
+- Völkermarkter ST 1868
+- WSC Hertha
+- Wacker Nordhausen
+- Weiche Flensburg 08
+- Wormatia Worms
+- Wuhan Three Towns
+- Xanthi FC
+- Yeni Malatyaspor
+- Yeovil Town
+- Ümraniyespor
+- İstanbulspor AŞ
+- ŠK Slovan Bratislava (SVK)
+
+## Équipes reconnues dont les matchs à domicile ne vont dans aucun stade de la carte
+
+- Everton FC (Q5794) : 285 matchs
+- Real Zaragoza (Q10308) : 208 matchs
+- SC Freiburg (Q106394) : 191 matchs
+- Brentford FC (Q19571) : 177 matchs
+- AFC Wimbledon (Q48851) : 156 matchs
+- Tottenham Hotspur (Q18741) : 133 matchs
+- Nîmes Olympique (Q730809) : 128 matchs
+- West Ham United (Q18747) : 118 matchs
+- Rapid Wien (Q131215) : 100 matchs
+- Atlético Madrid (Q8701) : 95 matchs
+- York City (Q48954) : 92 matchs
+- FC Barcelona B (Q10467) : 84 matchs
+- Cagliari Calcio (Q1900) : 78 matchs
+- Barnet FC (Q9408) : 69 matchs
+- FC Lugano (Q633521) : 54 matchs
+- Frosinone Calcio (Q845043) : 51 matchs
+- AEK Athen (Q201584) : 51 matchs
+- Rotherham United (Q48950) : 46 matchs
+- Göztepe (Q1423118) : 46 matchs
+- FC Barcelona (Q7156) : 41 matchs
+- Jahn Regensburg (Q265570) : 36 matchs
+- FC Chambly (Q3076567) : 34 matchs
+- Budapest Honvéd (Q275612) : 30 matchs
+- Olympique Lyonnais (Q704) : 28 matchs
+- Atlético Madrid (ESP) (Q8701) : 23 matchs
+- Zenit St. Petersburg (RUS) (Q29108) : 18 matchs
+- Dinamo Moskva (Q17497) : 15 matchs
+- Western Sydney Wanderers (Q999035) : 13 matchs
+- FAR de Rabat (Q1270141) : 13 matchs
+- Sydney FC (Q999035) : 12 matchs
+- Union de Touarga (Q3550032) : 12 matchs
+- Central Córdoba SdE (Q5060684) : 11 matchs
+- Olympique Lyonnais (FRA) (Q704) : 7 matchs
+- FC Barcelona (ESP) (Q7156) : 7 matchs
+- BATE Borisov (BLR) (Q191101) : 6 matchs
+- Lille OSC (FRA) (Q19516) : 3 matchs
+- Trabzonspor (TUR) (Q192641) : 3 matchs
+- Spartak Moskva (RUS) (Q29112) : 3 matchs
+- FK Rostov (RUS) (Q182930) : 3 matchs
+- Tottenham Hotspur (ENG) (Q18741) : 3 matchs
+- AEK Athen (GRE) (Q201584) : 3 matchs
