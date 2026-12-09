@@ -1,6 +1,6 @@
 # Fiches équipes
 
-- 3921 fiches, 550 avec couleurs.
+- 3921 fiches, 2276 avec couleurs.
 - 35 noms regroupés avec un club de la carte :
 
   - AC Cesena → Cesena Football Club
