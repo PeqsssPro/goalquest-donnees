@@ -1,7 +1,7 @@
 # Fiches équipes
 
-- 3921 fiches, 2276 avec couleurs.
-- 35 noms regroupés avec un club de la carte :
+- 4063 fiches, 2278 avec couleurs.
+- 33 noms regroupés avec un club de la carte :
 
   - AC Cesena → Cesena Football Club
   - Al Masry Club → Al-Masry Club
@@ -28,8 +28,6 @@
   - National Bank SC → National Bank of Egypt Sporting Club
   - Náxara → Náxara CD (à l'extérieur seulement)
   - Qingdao West Coast → Qingdao West Coast Football Club
-  - Real Betis Balompié → Betis Balompié
-  - Real Betis → Betis Balompié
   - Remo PA → Clube do Remo
   - Saint-Malo → US Saint-Malo (à l'extérieur seulement)
   - Saint-Pryvé Saint-Hilaire FC → Saint-Pryvé Saint-Hilaire Football Club
